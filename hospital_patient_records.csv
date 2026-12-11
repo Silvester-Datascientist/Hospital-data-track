@@ -1,0 +1,1001 @@
+Patient_ID,Age,Gender,Department,Disease,Admission_Date,Stay_Days,Treatment_Cost,Recovery_Rate,Doctor
+1001,0,Male,Neurology,Fracture,2023-03-08 00:00:00,10,18802508,88.4,Dr.Verma
+1002,0,Female,Neurology,Fracture,2023-10-26 15:00:00,11,79870,77.5,Dr.Sharma
+1003,0,Male,Neurology,Diabetes,2023-11-29 13:00:00,8,108939,61.0,Dr.Verma
+1004,0,Male,Neurology,Diabetes,2023-11-19 22:00:00,7,23897,97.0,Dr.Singh
+1005,0,Male,Pediatrics,Fracture,2023-03-08 13:00:00,14,159342,91.4,Dr.Khan
+1006,0,Female,General,Fracture,2023-10-08 12:00:00,11,67829,87.9,Dr.Verma
+1007,0,Male,Neurology,Migraine,2023-05-24 07:00:00,9,14338,93.4,Dr.Verma
+1008,0,Female,Orthopedics,Fever,2023-05-28 02:00:00,11,109477,94.9,Dr.Khan
+1009,0,Female,Pediatrics,Heart Attack,2023-08-25 21:00:00,10,94522,73.2,Dr.Verma
+1010,0,Male,Cardiology,Asthma,2023-08-08 19:00:00,7,106769,83.6,Dr.Sharma
+1011,0,Male,Cardiology,Heart Attack,2023-06-03 03:00:00,12,123149,83.5,Dr.Singh
+1012,0,Male,Neurology,Asthma,2023-12-31 16:00:00,24,82393,70.6,Dr.Mehta
+1013,0,Male,General,Fever,2023-03-05 08:00:00,14,134362,68.8,Dr.Khan
+1014,0,Female,Neurology,Fever,2023-02-05 10:00:00,16,66782,64.7,Dr.Khan
+1015,0,Male,Orthopedics,Heart Attack,2023-01-11 20:00:00,25,92690,85.5,Dr.Mehta
+1016,0,Male,General,Diabetes,2023-10-25 20:00:00,16,35460,90.1,Dr.Verma
+1017,0,Female,General,Migraine,2023-05-29 04:00:00,7,103747,89.3,Dr.Verma
+1018,0,Male,Orthopedics,Migraine,2023-06-09 07:00:00,11,50716,72.4,Dr.Verma
+1019,0,Male,Pediatrics,Fracture,2023-08-25 19:00:00,13,115115,68.2,Dr.Khan
+1020,0,Female,Pediatrics,Fracture,2023-06-08 22:00:00,13,130556,77.6,Dr.Singh
+1021,0,Female,Neurology,Fracture,2023-07-29 01:00:00,5,139127,81.2,Dr.Sharma
+1022,0,Female,General,Fracture,2023-01-22 20:00:00,4,149504,95.3,Dr.Mehta
+1023,0,Male,Pediatrics,Heart Attack,2023-02-27 11:00:00,10,30098,93.7,Dr.Khan
+1024,0,Female,Cardiology,Asthma,2023-12-07 14:00:00,23,32422,95.2,Dr.Sharma
+1025,0,Female,Cardiology,Asthma,2023-06-14 01:00:00,19,149074,92.7,Dr.Sharma
+1026,0,Male,Pediatrics,Asthma,2023-03-03 16:00:00,22,68362,97.1,Dr.Singh
+1027,0,Female,Cardiology,Migraine,2023-05-15 16:00:00,6,15850,78.1,Dr.Sharma
+1028,0,Female,Pediatrics,Heart Attack,2023-05-03 15:00:00,11,54474,62.2,Dr.Singh
+1029,0,Female,Neurology,Fracture,2023-04-11 18:00:00,15,135757,63.6,Dr.Mehta
+1030,0,Female,Cardiology,Heart Attack,2023-04-18 22:00:00,12,64538,75.2,Dr.Singh
+1031,0,Female,Pediatrics,Fracture,2023-09-24 20:00:00,12,23357,70.2,Dr.Mehta
+1032,0,Male,General,Fracture,2023-02-08 17:00:00,10,118872,66.9,Dr.Khan
+1033,0,Female,Orthopedics,Fracture,2023-04-24 23:00:00,3,40804,96.6,Dr.Sharma
+1034,0,Female,Pediatrics,Fracture,2023-06-20 16:00:00,22,64214,67.8,Dr.Sharma
+1035,0,Male,Neurology,Diabetes,2023-07-17 16:00:00,24,12576,96.9,Dr.Sharma
+1036,0,Female,Neurology,Diabetes,2023-11-18 13:00:00,3,101095,89.3,Dr.Singh
+1037,0,Male,Pediatrics,Asthma,2023-12-03 18:00:00,11,77897,84.8,Dr.Khan
+1038,0,Male,Neurology,Fracture,2023-04-19 01:00:00,14,140323,86.1,Dr.Mehta
+1039,0,Female,Pediatrics,Diabetes,2023-07-16 12:00:00,20,61485,73.0,Dr.Singh
+1040,0,Male,Pediatrics,Diabetes,2023-01-09 10:00:00,25,42281,85.0,Dr.Verma
+1041,0,Male,General,Fracture,2023-08-14 21:00:00,11,36566,67.5,Dr.Mehta
+1042,0,Male,Neurology,Migraine,2023-02-25 01:00:00,19,41623,96.0,Dr.Singh
+1043,0,Male,Cardiology,Migraine,2023-01-27 15:00:00,24,78761,71.9,Dr.Singh
+1044,0,Female,Neurology,Fracture,2023-09-03 04:00:00,21,24900,70.1,Dr.Khan
+1045,0,Female,Cardiology,Fracture,2023-03-07 21:00:00,8,71550,87.4,Dr.Sharma
+1046,0,Male,Pediatrics,Fracture,2023-06-24 20:00:00,21,138492,85.4,Dr.Singh
+1047,0,Male,Cardiology,Fracture,2023-02-06 05:00:00,11,125613,77.6,Dr.Singh
+1048,0,Male,General,Fracture,2023-09-30 20:00:00,2,106314,84.4,Dr.Sharma
+1049,0,Male,General,Fever,2023-10-07 11:00:00,20,144183,66.5,Dr.Sharma
+1050,0,Female,Pediatrics,Diabetes,2023-07-29 23:00:00,22,127471,86.0,Dr.Mehta
+1051,0,Female,General,Heart Attack,2023-11-02 17:00:00,10,108579,70.7,Dr.Singh
+1052,0,Female,Orthopedics,Migraine,2023-06-09 00:00:00,12,139733,70.8,Dr.Singh
+1053,0,Male,Neurology,Heart Attack,2023-03-10 04:00:00,10,30412,66.6,Dr.Verma
+1054,0,Male,Cardiology,Heart Attack,2023-02-25 09:00:00,4,133102,73.0,Dr.Khan
+1055,0,Female,Orthopedics,Fracture,2023-03-22 05:00:00,25,55717,73.0,Dr.Singh
+1056,0,Female,Cardiology,Fever,2023-03-15 03:00:00,2,120493,77.7,Dr.Mehta
+1057,0,Female,Pediatrics,Diabetes,2023-04-28 23:00:00,15,147171,67.6,Dr.Sharma
+1058,0,Male,Orthopedics,Fever,2023-03-20 20:00:00,2,85411,67.7,Dr.Sharma
+1059,0,Female,Neurology,Fever,2023-08-04 10:00:00,18,25132,81.0,Dr.Khan
+1060,0,Female,General,Fever,2023-02-24 05:00:00,23,66793,65.3,Dr.Verma
+1061,0,Male,Cardiology,Diabetes,2023-08-15 04:00:00,17,72214,86.6,Dr.Singh
+1062,0,Male,General,Fracture,2023-05-02 21:00:00,16,150636,96.3,Dr.Verma
+1063,0,Female,General,Fracture,2023-09-08 07:00:00,21,151490,76.6,Dr.Singh
+1064,0,Male,General,Diabetes,2023-07-07 00:00:00,25,96132,94.7,Dr.Singh
+1065,0,Male,Pediatrics,Fracture,2023-11-27 09:00:00,22,152698,64.1,Dr.Singh
+1066,0,Female,Cardiology,Fracture,2023-06-10 10:00:00,7,76571,62.0,Dr.Khan
+1067,0,Female,Orthopedics,Diabetes,2023-04-18 14:00:00,15,72858,87.8,Dr.Singh
+1068,0,Male,Neurology,Asthma,2023-08-04 08:00:00,21,135802,89.3,Dr.Singh
+1069,0,Female,Orthopedics,Fracture,2023-08-29 22:00:00,9,110774,92.4,Dr.Verma
+1070,0,Male,General,Diabetes,2023-06-10 15:00:00,18,89311,62.6,Dr.Mehta
+1071,0,Female,Cardiology,Fever,2023-07-24 23:00:00,2,79598,89.9,Dr.Khan
+1072,0,Male,Orthopedics,Fracture,2023-06-21 08:00:00,23,116429,74.7,Dr.Singh
+1073,0,Female,General,Fever,2023-04-22 15:00:00,16,123512,71.9,Dr.Khan
+1074,0,Female,Cardiology,Fracture,2023-04-25 08:00:00,19,84607,67.0,Dr.Singh
+1075,0,Female,Cardiology,Fever,2023-11-28 16:00:00,21,16674,98.3,Dr.Singh
+1076,0,Female,General,Fracture,2023-09-04 17:00:00,7,27071,62.8,Dr.Singh
+1077,0,Male,Orthopedics,Diabetes,2023-02-04 07:00:00,12,33335,91.8,Dr.Singh
+1078,0,Female,Cardiology,Migraine,2023-12-18 22:00:00,22,80389,84.7,Dr.Verma
+1079,0,Male,Cardiology,Migraine,2023-09-17 20:00:00,5,102901,88.3,Dr.Verma
+1080,0,Male,Cardiology,Migraine,2023-01-19 21:00:00,21,130957,87.5,Dr.Singh
+1081,0,Male,Orthopedics,Diabetes,2023-09-23 05:00:00,8,46417,93.0,Dr.Singh
+1082,0,Male,Orthopedics,Asthma,2023-08-04 17:00:00,15,128416,67.4,Dr.Singh
+1083,0,Male,General,Fracture,2023-12-01 02:00:00,14,110575,60.4,Dr.Singh
+1084,0,Male,Cardiology,Heart Attack,2023-06-28 02:00:00,18,19645,83.2,Dr.Mehta
+1085,0,Female,General,Fever,2023-07-09 23:00:00,22,63980,73.9,Dr.Sharma
+1086,0,Male,General,Asthma,2023-04-25 03:00:00,10,56793,65.1,Dr.Sharma
+1087,0,Female,Neurology,Migraine,2023-04-28 20:00:00,6,143223,67.5,Dr.Verma
+1088,0,Female,Cardiology,Fever,2023-08-14 10:00:00,12,148337,73.0,Dr.Singh
+1089,0,Male,Pediatrics,Diabetes,2023-10-30 07:00:00,16,133250,63.1,Dr.Sharma
+1090,0,Male,Orthopedics,Heart Attack,2023-11-22 01:00:00,20,90144,62.6,Dr.Sharma
+1091,0,Female,Neurology,Heart Attack,2023-10-09 16:00:00,20,84939,95.2,Dr.Mehta
+1092,0,Female,General,Fever,2023-08-11 17:00:00,10,58099,72.3,Dr.Khan
+1093,0,Female,Cardiology,Fracture,2023-07-02 11:00:00,24,126388,97.7,Dr.Sharma
+1094,0,Female,Neurology,Asthma,2023-05-04 19:00:00,3,24769,97.1,Dr.Singh
+1095,0,Male,Pediatrics,Heart Attack,2023-10-08 07:00:00,4,52128,65.8,Dr.Sharma
+1096,0,Female,General,Fracture,2023-04-27 13:00:00,2,32010,87.6,Dr.Khan
+1097,0,Male,Pediatrics,Diabetes,2023-04-08 06:00:00,24,85150,83.2,Dr.Mehta
+1098,0,Female,General,Asthma,2023-11-13 13:00:00,6,56363,86.7,Dr.Verma
+1099,0,Male,Orthopedics,Fever,2023-08-04 03:00:00,16,41227,64.1,Dr.Singh
+1100,0,Male,Cardiology,Fracture,2023-05-10 11:00:00,21,67709,67.6,Dr.Verma
+1101,0,Female,Cardiology,Diabetes,2023-11-12 13:00:00,20,139411,63.3,Dr.Khan
+1102,0,Female,Pediatrics,Fracture,2023-12-18 13:00:00,24,94585,83.4,Dr.Khan
+1103,0,Male,Pediatrics,Migraine,2023-04-27 10:00:00,3,133814,97.9,Dr.Sharma
+1104,0,Female,Pediatrics,Diabetes,2023-07-10 15:00:00,11,147257,85.9,Dr.Khan
+1105,0,Male,Neurology,Migraine,2023-06-26 12:00:00,14,145518,87.4,Dr.Verma
+1106,0,Male,Cardiology,Asthma,2023-09-14 06:00:00,18,63948,97.8,Dr.Sharma
+1107,0,Male,Cardiology,Migraine,2023-12-14 05:00:00,16,141866,86.2,Dr.Singh
+1108,0,Male,General,Fracture,2023-07-20 15:00:00,15,146587,61.9,Dr.Mehta
+1109,0,Female,Pediatrics,Fracture,2023-10-19 22:00:00,9,154020,93.4,Dr.Mehta
+1110,0,Female,Pediatrics,Fever,2023-08-06 18:00:00,4,63948,74.3,Dr.Singh
+1111,0,Male,Neurology,Migraine,2023-11-20 15:00:00,12,45793,60.6,Dr.Sharma
+1112,0,Female,Pediatrics,Asthma,2023-05-28 22:00:00,8,98472,79.7,Dr.Verma
+1113,0,Female,Neurology,Diabetes,2023-05-21 21:00:00,15,149909,96.0,Dr.Sharma
+1114,0,Male,Orthopedics,Migraine,2023-06-04 12:00:00,21,145291,70.2,Dr.Khan
+1115,0,Male,Neurology,Heart Attack,2023-12-30 02:00:00,15,96539,79.1,Dr.Verma
+1116,0,Male,Orthopedics,Fever,2023-08-12 15:00:00,15,34087,67.0,Dr.Khan
+1117,0,Female,Pediatrics,Asthma,2023-02-25 14:00:00,3,74529,62.6,Dr.Sharma
+1118,0,Female,Cardiology,Asthma,2023-01-15 06:00:00,17,117689,63.5,Dr.Mehta
+1119,0,Male,Neurology,Migraine,2023-07-09 20:00:00,12,94935,88.0,Dr.Sharma
+1120,0,Male,Cardiology,Heart Attack,2023-10-22 20:00:00,4,63129,93.2,Dr.Sharma
+1121,0,Male,Pediatrics,Fever,2023-06-24 07:00:00,7,62705,65.9,Dr.Sharma
+1122,0,Female,Cardiology,Heart Attack,2023-07-24 11:00:00,20,20842,71.4,Dr.Verma
+1123,0,Female,Pediatrics,Fever,2023-10-19 04:00:00,24,54705,67.8,Dr.Verma
+1124,0,Female,General,Diabetes,2023-07-08 04:00:00,14,111067,61.4,Dr.Sharma
+1125,0,Female,General,Migraine,2023-11-28 06:00:00,25,47714,81.4,Dr.Mehta
+1126,0,Male,Pediatrics,Migraine,2023-08-21 08:00:00,6,159022,87.0,Dr.Mehta
+1127,0,Male,Orthopedics,Migraine,2023-09-24 06:00:00,9,24199,85.0,Dr.Singh
+1128,0,Female,Neurology,Heart Attack,2023-10-13 03:00:00,24,99138,75.2,Dr.Sharma
+1129,0,Female,Cardiology,Migraine,2023-08-17 10:00:00,6,85491,81.5,Dr.Verma
+1130,0,Female,General,Asthma,2023-01-19 14:00:00,17,135329,64.0,Dr.Khan
+1131,0,Female,Neurology,Fracture,2023-06-06 07:00:00,7,143388,66.3,Dr.Singh
+1132,33,Female,General,Asthma,2023-02-21 12:00:00,9,92434,95.8,Dr.Verma
+1133,80,Male,Orthopedics,Migraine,2023-07-06 06:00:00,13,105262,89.3,Dr.Verma
+1134,21,Male,Neurology,Asthma,2023-02-22 16:00:00,10,115445,95.5,Dr.Khan
+1135,51,Male,Pediatrics,Fever,2023-07-05 15:00:00,22,89104,95.2,Dr.Verma
+1136,71,Male,Pediatrics,Migraine,2023-05-06 23:00:00,25,39363,85.1,Dr.Singh
+1137,53,Male,Neurology,Fever,2023-01-08 01:00:00,14,75431,95.7,Dr.Sharma
+1138,80,Male,Neurology,Diabetes,2023-02-15 20:00:00,14,47749,76.2,Dr.Singh
+1139,39,Male,Neurology,Migraine,2023-07-03 08:00:00,3,80731,60.5,Dr.Mehta
+1140,20,Male,Neurology,Diabetes,2023-01-29 01:00:00,7,103042,62.8,Dr.Verma
+1141,69,Female,Pediatrics,Asthma,2023-11-09 16:00:00,2,42973,64.6,Dr.Sharma
+1142,22,Male,Pediatrics,Heart Attack,2023-10-04 04:00:00,22,48914,64.0,Dr.Singh
+1143,69,Male,Cardiology,Diabetes,2023-09-16 04:00:00,7,133794,73.8,Dr.Verma
+1144,67,Female,General,Fracture,2023-03-04 23:00:00,10,67904,87.1,Dr.Verma
+1145,74,Male,Orthopedics,Heart Attack,2023-10-18 05:00:00,22,41360,90.5,Dr.Singh
+1146,50,Male,General,Fracture,2023-08-20 13:00:00,19,117549,82.8,Dr.Verma
+1147,77,Female,Orthopedics,Asthma,2023-05-23 04:00:00,16,118060,66.0,Dr.Mehta
+1148,29,Female,Neurology,Migraine,2023-01-01 02:00:00,2,134271,88.8,Dr.Verma
+1149,47,Male,Orthopedics,Diabetes,2023-07-13 00:00:00,15,124477,73.9,Dr.Sharma
+1150,26,Female,Cardiology,Fracture,2023-10-18 00:00:00,15,158811,60.9,Dr.Sharma
+1151,69,Male,Neurology,Asthma,2023-01-13 11:00:00,9,97080,71.1,Dr.Sharma
+1152,65,Female,Orthopedics,Asthma,2023-01-20 10:00:00,19,54449,73.0,Dr.Verma
+1153,72,Male,Cardiology,Heart Attack,2023-05-20 00:00:00,24,139713,70.8,Dr.Mehta
+1154,69,Male,Neurology,Asthma,2023-07-06 08:00:00,8,51192,91.3,Dr.Mehta
+1155,38,Male,Neurology,Asthma,2023-06-23 06:00:00,9,55075,89.3,Dr.Sharma
+1156,22,Female,Orthopedics,Fracture,2023-06-05 13:00:00,9,134617,86.8,Dr.Khan
+1157,80,Male,Pediatrics,Heart Attack,2023-04-04 23:00:00,22,142479,65.7,Dr.Mehta
+1158,51,Male,Orthopedics,Diabetes,2023-01-22 16:00:00,3,62222,91.1,Dr.Sharma
+1159,24,Female,Neurology,Fracture,2023-01-12 22:00:00,23,119952,86.1,Dr.Singh
+1160,80,Male,Cardiology,Diabetes,2023-02-06 04:00:00,20,148514,67.8,Dr.Khan
+1161,84,Male,Neurology,Migraine,2023-09-09 05:00:00,13,130214,85.0,Dr.Verma
+1162,47,Male,Cardiology,Diabetes,2023-10-14 18:00:00,16,12739,78.8,Dr.Khan
+1163,69,Female,Neurology,Diabetes,2023-06-08 07:00:00,23,110357,77.1,Dr.Singh
+1164,20,Male,Pediatrics,Fever,2023-01-29 20:00:00,20,37143,64.7,Dr.Mehta
+1165,24,Male,Orthopedics,Diabetes,2023-06-01 11:00:00,8,137258,80.1,Dr.Verma
+1166,36,Female,Orthopedics,Asthma,2023-12-26 04:00:00,3,21921,64.2,Dr.Khan
+1167,61,Male,Neurology,Fever,2023-04-02 20:00:00,17,158978,66.7,Dr.Khan
+1168,26,Male,Cardiology,Migraine,2023-06-29 13:00:00,5,38244,65.4,Dr.Verma
+1169,20,Male,Cardiology,Migraine,2023-07-16 19:00:00,4,74184,96.7,Dr.Singh
+1170,62,Male,Orthopedics,Asthma,2023-05-01 10:00:00,25,46644,71.2,Dr.Sharma
+1171,69,Male,Pediatrics,Diabetes,2023-06-09 03:00:00,13,132459,73.9,Dr.Singh
+1172,67,Male,Pediatrics,Migraine,2023-06-22 16:00:00,17,70237,72.7,Dr.Verma
+1173,71,Male,Cardiology,Diabetes,2023-06-23 02:00:00,7,122197,94.5,Dr.Mehta
+1174,71,Male,Orthopedics,Migraine,2023-09-19 15:00:00,4,21948,81.8,Dr.Mehta
+1175,58,Female,General,Fracture,2023-08-01 10:00:00,3,79024,95.3,Dr.Mehta
+1176,52,Male,Neurology,Migraine,2023-01-20 18:00:00,10,146835,71.8,Dr.Khan
+1177,75,Female,Pediatrics,Fever,2023-01-03 20:00:00,2,149188,64.8,Dr.Mehta
+1178,41,Male,General,Fever,2023-05-30 09:00:00,12,42886,81.5,Dr.Sharma
+1179,24,Female,Pediatrics,Fever,2023-11-28 21:00:00,9,70375,73.5,Dr.Khan
+1180,68,Female,Neurology,Migraine,2023-01-14 02:00:00,14,72548,90.9,Dr.Sharma
+1181,36,Female,Pediatrics,Asthma,2023-01-26 02:00:00,16,95688,93.8,Dr.Sharma
+1182,83,Female,Pediatrics,Heart Attack,2023-09-05 23:00:00,9,91525,78.4,Dr.Verma
+1183,45,Female,Pediatrics,Heart Attack,2023-06-14 13:00:00,12,27679,97.3,Dr.Verma
+1184,75,Female,General,Asthma,2023-03-26 10:00:00,3,124874,81.4,Dr.Sharma
+1185,20,Female,Orthopedics,Heart Attack,2023-03-17 03:00:00,9,45414,70.7,Dr.Sharma
+1186,62,Male,Pediatrics,Migraine,2023-08-31 06:00:00,25,58611,79.0,Dr.Sharma
+1187,48,Male,Neurology,Fever,2023-07-11 16:00:00,25,136423,61.8,Dr.Singh
+1188,48,Female,Orthopedics,Diabetes,2023-08-21 19:00:00,13,114068,91.0,Dr.Singh
+1189,35,Female,Cardiology,Diabetes,2023-04-13 21:00:00,24,70689,64.3,Dr.Verma
+1190,83,Female,General,Fracture,2023-07-12 09:00:00,14,147046,72.1,Dr.Mehta
+1191,44,Female,Pediatrics,Fever,2023-11-10 10:00:00,5,70324,81.9,Dr.Singh
+1192,74,Male,Cardiology,Diabetes,2023-04-26 03:00:00,22,95693,62.0,Dr.Verma
+1193,46,Female,General,Migraine,2023-05-25 01:00:00,11,48405,63.4,Dr.Verma
+1194,21,Female,Orthopedics,Asthma,2023-03-01 10:00:00,16,39112,86.9,Dr.Verma
+1195,76,Male,Pediatrics,Asthma,2023-08-22 13:00:00,17,84758,63.1,Dr.Mehta
+1196,30,Female,Cardiology,Diabetes,2023-01-12 02:00:00,9,95326,78.5,Dr.Khan
+1197,36,Male,Cardiology,Asthma,2023-04-01 09:00:00,19,131260,73.3,Dr.Sharma
+1198,75,Male,Pediatrics,Asthma,2023-09-18 15:00:00,14,69853,69.1,Dr.Khan
+1199,77,Female,Neurology,Fracture,2023-01-08 19:00:00,10,144484,67.6,Dr.Mehta
+1200,79,Female,Pediatrics,Fever,2023-12-28 22:00:00,9,101892,89.4,Dr.Singh
+1201,46,Female,Neurology,Diabetes,2023-05-28 08:00:00,19,22376,96.6,Dr.Khan
+1202,68,Female,Orthopedics,Asthma,2023-05-26 09:00:00,7,121387,65.7,Dr.Mehta
+1203,39,Female,Orthopedics,Heart Attack,2023-07-15 20:00:00,4,97073,96.9,Dr.Sharma
+1204,67,Male,Orthopedics,Asthma,2023-08-22 16:00:00,23,69624,83.0,Dr.Sharma
+1205,51,Female,General,Diabetes,2023-06-17 06:00:00,9,81156,84.8,Dr.Khan
+1206,21,Male,Pediatrics,Asthma,2023-11-19 16:00:00,17,56665,87.4,Dr.Khan
+1207,45,Female,Pediatrics,Fracture,2023-12-18 03:00:00,19,102913,87.2,Dr.Sharma
+1208,49,Male,Pediatrics,Fever,2023-03-15 10:00:00,22,95908,91.6,Dr.Singh
+1209,35,Female,Orthopedics,Asthma,2023-09-15 07:00:00,17,78196,78.8,Dr.Khan
+1210,43,Male,Orthopedics,Fracture,2023-04-20 23:00:00,18,54209,80.7,Dr.Sharma
+1211,51,Female,Pediatrics,Migraine,2023-12-30 00:00:00,22,70999,72.7,Dr.Mehta
+1212,21,Female,Pediatrics,Diabetes,2023-04-03 20:00:00,24,85680,64.4,Dr.Sharma
+1213,28,Male,Orthopedics,Fracture,2023-04-18 06:00:00,3,81838,85.7,Dr.Singh
+1214,69,Male,Pediatrics,Diabetes,2023-09-18 00:00:00,19,57775,61.7,Dr.Mehta
+1215,41,Female,Cardiology,Diabetes,2023-10-16 15:00:00,6,98135,70.9,Dr.Singh
+1216,58,Male,Pediatrics,Diabetes,2023-02-16 16:00:00,23,45529,64.0,Dr.Sharma
+1217,55,Male,Neurology,Heart Attack,2023-07-22 03:00:00,3,86145,67.7,Dr.Khan
+1218,54,Male,Cardiology,Asthma,2023-05-07 00:00:00,7,29989,84.7,Dr.Singh
+1219,45,Male,General,Fever,2023-08-12 02:00:00,6,81877,84.3,Dr.Verma
+1220,50,Male,Pediatrics,Diabetes,2023-07-23 09:00:00,16,128029,76.4,Dr.Khan
+1221,73,Male,Pediatrics,Fever,2023-12-26 03:00:00,2,133039,63.8,Dr.Singh
+1222,82,Female,Neurology,Migraine,2023-12-07 16:00:00,2,114814,76.9,Dr.Mehta
+1223,35,Male,General,Fever,2023-08-27 01:00:00,14,122355,73.8,Dr.Sharma
+1224,62,Male,Orthopedics,Fever,2023-09-05 18:00:00,25,21760,87.8,Dr.Mehta
+1225,82,Female,General,Heart Attack,2023-11-25 20:00:00,14,62524,82.4,Dr.Mehta
+1226,18,Female,Orthopedics,Fever,2023-03-08 17:00:00,12,108829,79.1,Dr.Khan
+1227,70,Female,General,Asthma,2023-09-22 22:00:00,17,130485,78.9,Dr.Khan
+1228,51,Male,Pediatrics,Diabetes,2023-10-09 22:00:00,15,98261,97.1,Dr.Singh
+1229,82,Female,Orthopedics,Fracture,2023-02-16 01:00:00,11,138340,89.2,Dr.Mehta
+1230,56,Female,Orthopedics,Diabetes,2023-11-18 08:00:00,16,52413,79.3,Dr.Khan
+1231,74,Female,Neurology,Diabetes,2023-09-13 18:00:00,2,34716,78.6,Dr.Verma
+1232,29,Female,Orthopedics,Fever,2023-05-07 08:00:00,7,24784,61.4,Dr.Sharma
+1233,27,Male,Cardiology,Fever,2023-06-26 17:00:00,18,98237,96.2,Dr.Singh
+1234,80,Male,Orthopedics,Fever,2023-06-28 18:00:00,10,110447,72.5,Dr.Khan
+1235,53,Male,General,Fracture,2023-12-02 23:00:00,3,54226,70.1,Dr.Singh
+1236,55,Male,Cardiology,Migraine,2023-12-20 07:00:00,4,127981,98.4,Dr.Khan
+1237,29,Male,Cardiology,Fever,2023-10-22 08:00:00,22,121397,87.7,Dr.Verma
+1238,33,Male,Orthopedics,Fever,2023-08-27 00:00:00,9,65299,62.2,Dr.Sharma
+1239,72,Male,Orthopedics,Heart Attack,2023-02-08 06:00:00,2,47340,62.8,Dr.Verma
+1240,38,Female,Neurology,Diabetes,2023-11-30 06:00:00,19,121862,61.4,Dr.Sharma
+1241,57,Female,Pediatrics,Diabetes,2023-02-18 10:00:00,14,111367,83.2,Dr.Verma
+1242,39,Female,Orthopedics,Asthma,2023-03-02 10:00:00,12,37276,63.1,Dr.Khan
+1243,35,Male,Neurology,Diabetes,2023-01-26 20:00:00,23,49758,95.9,Dr.Sharma
+1244,29,Male,Pediatrics,Fracture,2023-12-12 18:00:00,9,83923,96.0,Dr.Verma
+1245,80,Female,Orthopedics,Heart Attack,2023-06-30 17:00:00,15,87649,81.2,Dr.Khan
+1246,80,Male,Orthopedics,Diabetes,2023-03-28 00:00:00,19,36561,83.8,Dr.Mehta
+1247,25,Female,Orthopedics,Diabetes,2023-01-30 11:00:00,16,152399,71.5,Dr.Singh
+1248,41,Female,Cardiology,Asthma,2023-05-31 17:00:00,6,69520,62.8,Dr.Verma
+1249,55,Female,Orthopedics,Heart Attack,2023-09-22 05:00:00,18,68433,88.4,Dr.Verma
+1250,43,Female,Cardiology,Diabetes,2023-12-30 10:00:00,19,20958,64.3,Dr.Mehta
+1251,66,Female,General,Migraine,2023-07-21 17:00:00,4,141609,63.7,Dr.Singh
+1252,35,Male,Neurology,Asthma,2023-08-10 19:00:00,5,46801,72.2,Dr.Singh
+1253,21,Male,Pediatrics,Asthma,2023-11-02 20:00:00,18,158067,60.9,Dr.Khan
+1254,40,Male,Cardiology,Diabetes,2023-11-26 10:00:00,4,85410,76.9,Dr.Verma
+1255,58,Female,Pediatrics,Fracture,2023-04-13 09:00:00,23,141477,87.3,Dr.Sharma
+1256,30,Male,General,Diabetes,2023-12-29 09:00:00,4,38510,90.9,Dr.Verma
+1257,72,Female,Cardiology,Migraine,2023-07-09 16:00:00,25,36548,83.4,Dr.Mehta
+1258,18,Male,Cardiology,Migraine,2023-12-06 10:00:00,18,130564,92.6,Dr.Verma
+1259,22,Male,Orthopedics,Heart Attack,2023-02-12 09:00:00,12,133309,75.9,Dr.Verma
+1260,52,Male,Orthopedics,Diabetes,2023-02-05 04:00:00,8,92377,92.7,Dr.Singh
+1261,52,Female,Pediatrics,Migraine,2023-11-19 11:00:00,10,16758,79.7,Dr.Khan
+1262,37,Female,Cardiology,Fracture,2023-09-03 05:00:00,19,151671,68.9,Dr.Sharma
+1263,35,Male,Neurology,Fever,2023-03-05 12:00:00,20,70208,96.3,Dr.Khan
+1264,22,Female,Orthopedics,Heart Attack,2023-11-23 21:00:00,7,150525,70.9,Dr.Singh
+1265,62,Female,Cardiology,Heart Attack,2023-02-07 18:00:00,15,140868,61.4,Dr.Verma
+1266,43,Female,Cardiology,Migraine,2023-09-07 11:00:00,25,138020,69.6,Dr.Mehta
+1267,25,Male,General,Fracture,2023-03-16 23:00:00,8,113935,74.3,Dr.Khan
+1268,44,Female,Cardiology,Diabetes,2023-01-26 23:00:00,18,111641,73.8,Dr.Verma
+1269,80,Male,Cardiology,Asthma,2023-10-22 10:00:00,6,90845,80.3,Dr.Verma
+1270,35,Male,General,Fever,2023-11-06 18:00:00,22,15667,94.0,Dr.Khan
+1271,77,Female,Cardiology,Migraine,2023-02-08 08:00:00,6,69403,71.5,Dr.Verma
+1272,35,Female,General,Fracture,2023-02-03 21:00:00,9,120120,80.2,Dr.Khan
+1273,30,Female,General,Asthma,2023-08-13 08:00:00,13,132219,73.3,Dr.Sharma
+1274,35,Male,General,Diabetes,2023-01-11 06:00:00,10,94815,91.6,Dr.Sharma
+1275,39,Male,Cardiology,Fracture,2023-09-30 03:00:00,6,117014,66.4,Dr.Singh
+1276,26,Male,Pediatrics,Asthma,2023-12-01 20:00:00,17,15218,64.3,Dr.Verma
+1277,57,Male,Cardiology,Migraine,2023-10-02 07:00:00,2,81323,79.5,Dr.Singh
+1278,40,Male,Pediatrics,Asthma,2023-03-26 19:00:00,25,87143,85.9,Dr.Khan
+1279,66,Male,Pediatrics,Fracture,2023-03-11 02:00:00,3,144087,90.6,Dr.Khan
+1280,50,Female,Cardiology,Fever,2023-09-06 12:00:00,10,58035,82.8,Dr.Singh
+1281,47,Male,Cardiology,Fracture,2023-01-23 10:00:00,24,46032,89.8,Dr.Khan
+1282,49,Female,General,Fracture,2023-07-16 10:00:00,5,64152,75.3,Dr.Sharma
+1283,28,Female,General,Heart Attack,2023-06-13 04:00:00,3,37217,61.7,Dr.Verma
+1284,65,Female,General,Heart Attack,2023-09-29 01:00:00,19,94646,64.8,Dr.Sharma
+1285,24,Female,Neurology,Fracture,2023-03-15 08:00:00,3,107134,61.9,Dr.Sharma
+1286,66,Female,General,Fever,2023-10-06 11:00:00,23,130565,72.9,Dr.Singh
+1287,84,Female,Orthopedics,Fever,2023-09-13 19:00:00,12,155855,79.2,Dr.Sharma
+1288,69,Male,Neurology,Heart Attack,2023-03-29 11:00:00,22,22893,74.0,Dr.Khan
+1289,48,Male,Pediatrics,Fracture,2023-05-11 05:00:00,7,48593,81.7,Dr.Singh
+1290,39,Male,Pediatrics,Fracture,2023-01-25 06:00:00,5,56505,78.7,Dr.Mehta
+1291,76,Female,General,Heart Attack,2023-06-14 14:00:00,25,48951,86.2,Dr.Khan
+1292,35,Male,Pediatrics,Fever,2023-04-06 10:00:00,20,134437,85.8,Dr.Khan
+1293,50,Female,Neurology,Asthma,2023-02-11 21:00:00,23,32645,72.5,Dr.Sharma
+1294,69,Female,Neurology,Fracture,2023-07-24 10:00:00,9,16401,73.6,Dr.Sharma
+1295,79,Female,General,Migraine,2023-07-27 13:00:00,11,139363,82.6,Dr.Verma
+1296,79,Male,Orthopedics,Heart Attack,2023-02-01 01:00:00,15,154304,83.1,Dr.Singh
+1297,23,Male,Cardiology,Diabetes,2023-03-09 04:00:00,12,45506,72.4,Dr.Verma
+1298,78,Male,Pediatrics,Diabetes,2023-01-31 20:00:00,7,61262,73.0,Dr.Singh
+1299,25,Male,Orthopedics,Migraine,2023-09-05 08:00:00,11,86470,86.8,Dr.Khan
+1300,57,Female,Orthopedics,Asthma,2023-05-04 10:00:00,16,89840,85.0,Dr.Mehta
+1301,80,Male,Neurology,Diabetes,2023-01-26 14:00:00,2,158649,65.5,Dr.Khan
+1302,61,Male,Cardiology,Asthma,2023-03-11 01:00:00,10,71814,77.2,Dr.Verma
+1303,81,Female,Pediatrics,Fracture,2023-12-23 12:00:00,9,13796,94.3,Dr.Verma
+1304,41,Female,Orthopedics,Fever,2023-04-04 08:00:00,3,74568,61.8,Dr.Khan
+1305,39,Female,Neurology,Migraine,2023-09-07 03:00:00,4,94359,92.9,Dr.Verma
+1306,39,Male,Cardiology,Diabetes,2023-06-20 10:00:00,13,88499,66.6,Dr.Sharma
+1307,41,Male,Cardiology,Heart Attack,2023-03-08 10:00:00,4,87818,79.7,Dr.Sharma
+1308,63,Female,General,Asthma,2023-04-23 04:00:00,10,148547,76.5,Dr.Mehta
+1309,48,Male,Orthopedics,Fever,2023-01-06 13:00:00,15,131502,60.8,Dr.Verma
+1310,67,Male,Cardiology,Heart Attack,2023-09-30 17:00:00,22,49252,95.2,Dr.Mehta
+1311,45,Male,Orthopedics,Migraine,2023-05-03 06:00:00,4,64581,77.7,Dr.Verma
+1312,38,Male,Orthopedics,Asthma,2023-07-02 23:00:00,12,110802,96.7,Dr.Sharma
+1313,30,Female,Pediatrics,Heart Attack,2023-02-25 14:00:00,4,72730,71.3,Dr.Khan
+1314,54,Male,Neurology,Diabetes,2023-10-28 18:00:00,12,75403,93.3,Dr.Khan
+1315,78,Female,Neurology,Fracture,2023-03-21 01:00:00,13,36854,95.5,Dr.Khan
+1316,75,Female,Orthopedics,Heart Attack,2023-07-26 18:00:00,21,49646,81.6,Dr.Sharma
+1317,34,Male,Cardiology,Heart Attack,2023-11-15 08:00:00,12,121640,68.1,Dr.Khan
+1318,50,Male,Orthopedics,Fracture,2023-09-18 17:00:00,24,136753,86.5,Dr.Sharma
+1319,65,Male,Pediatrics,Diabetes,2023-08-09 19:00:00,5,128136,81.3,Dr.Sharma
+1320,59,Female,Pediatrics,Heart Attack,2023-11-21 06:00:00,3,57559,96.3,Dr.Khan
+1321,22,Male,Neurology,Heart Attack,2023-03-06 06:00:00,2,32226,77.1,Dr.Mehta
+1322,57,Male,Neurology,Fracture,2023-12-18 01:00:00,10,35634,70.6,Dr.Singh
+1323,20,Female,Pediatrics,Asthma,2023-07-23 14:00:00,6,70231,65.7,Dr.Khan
+1324,25,Female,Pediatrics,Diabetes,2023-05-30 18:00:00,4,88627,87.0,Dr.Mehta
+1325,61,Female,Pediatrics,Fever,2023-04-04 09:00:00,7,144149,97.4,Dr.Mehta
+1326,24,Male,General,Asthma,2023-09-29 03:00:00,25,145026,61.5,Dr.Verma
+1327,40,Male,Pediatrics,Fracture,2023-12-23 07:00:00,21,12400,88.5,Dr.Mehta
+1328,57,Male,Pediatrics,Migraine,2023-09-09 09:00:00,2,116718,95.6,Dr.Singh
+1329,61,Male,Pediatrics,Fracture,2023-01-12 21:00:00,23,56216,63.3,Dr.Khan
+1330,47,Female,General,Asthma,2023-06-21 02:00:00,6,41274,64.6,Dr.Verma
+1331,24,Female,Orthopedics,Migraine,2023-09-25 08:00:00,11,94146,86.7,Dr.Sharma
+1332,71,Female,Neurology,Migraine,2023-05-26 15:00:00,9,17019,85.0,Dr.Sharma
+1333,81,Female,Cardiology,Fracture,2023-10-10 05:00:00,11,61445,63.0,Dr.Khan
+1334,77,Male,Orthopedics,Fever,2023-09-16 21:00:00,20,93729,92.1,Dr.Sharma
+1335,68,Female,Orthopedics,Migraine,2023-01-25 21:00:00,19,52262,80.3,Dr.Verma
+1336,44,Male,Orthopedics,Fever,2023-07-23 09:00:00,16,99822,94.9,Dr.Singh
+1337,76,Male,Orthopedics,Migraine,2023-03-04 17:00:00,17,80085,93.8,Dr.Khan
+1338,50,Female,Cardiology,Heart Attack,2023-06-27 18:00:00,19,130312,91.3,Dr.Khan
+1339,27,Male,General,Heart Attack,2023-05-21 16:00:00,6,38865,80.0,Dr.Sharma
+1340,74,Female,Orthopedics,Migraine,2023-10-22 04:00:00,11,20451,70.0,Dr.Khan
+1341,39,Male,Neurology,Asthma,2023-11-13 01:00:00,4,90384,79.6,Dr.Sharma
+1342,80,Male,Cardiology,Asthma,2023-06-18 08:00:00,18,50020,64.2,Dr.Verma
+1343,42,Female,General,Heart Attack,2023-07-16 03:00:00,12,116590,85.4,Dr.Khan
+1344,76,Male,Orthopedics,Asthma,2023-08-17 07:00:00,17,25806,65.5,Dr.Verma
+1345,53,Male,General,Fracture,2023-08-28 15:00:00,15,97143,79.8,Dr.Mehta
+1346,49,Female,Neurology,Diabetes,2023-08-20 14:00:00,8,158495,62.5,Dr.Mehta
+1347,37,Male,Cardiology,Fever,2023-10-13 05:00:00,5,25780,71.8,Dr.Sharma
+1348,73,Male,Neurology,Migraine,2023-12-25 00:00:00,25,56669,69.2,Dr.Verma
+1349,22,Male,Orthopedics,Fever,2023-10-30 05:00:00,9,136972,84.0,Dr.Sharma
+1350,49,Female,General,Migraine,2023-02-19 10:00:00,4,90967,90.3,Dr.Khan
+1351,42,Male,Cardiology,Asthma,2023-06-23 18:00:00,9,37896,62.6,Dr.Sharma
+1352,54,Female,Orthopedics,Heart Attack,2023-06-18 08:00:00,23,43543,92.7,Dr.Mehta
+1353,35,Female,Pediatrics,Asthma,2023-07-05 06:00:00,8,125192,93.1,Dr.Khan
+1354,62,Female,Pediatrics,Heart Attack,2023-07-12 13:00:00,25,139412,73.4,Dr.Mehta
+1355,43,Female,Pediatrics,Fracture,2023-09-20 01:00:00,13,65363,85.5,Dr.Sharma
+1356,30,Female,Cardiology,Diabetes,2023-06-03 05:00:00,22,82127,75.7,Dr.Singh
+1357,31,Male,General,Fracture,2023-04-07 00:00:00,17,127848,66.3,Dr.Verma
+1358,64,Female,Pediatrics,Diabetes,2023-06-17 12:00:00,3,38185,80.5,Dr.Verma
+1359,35,Male,Neurology,Fracture,2023-11-08 10:00:00,14,42528,63.7,Dr.Verma
+1360,38,Male,Cardiology,Fever,2023-04-24 13:00:00,12,126615,93.8,Dr.Khan
+1361,60,Male,Cardiology,Heart Attack,2023-01-08 14:00:00,6,39625,95.5,Dr.Khan
+1362,40,Male,Orthopedics,Fracture,2023-12-23 09:00:00,15,126080,91.6,Dr.Singh
+1363,44,Female,Pediatrics,Diabetes,2023-03-13 20:00:00,4,85559,81.8,Dr.Khan
+1364,34,Female,General,Asthma,2023-08-09 22:00:00,18,158525,81.6,Dr.Verma
+1365,41,Male,Pediatrics,Fracture,2023-10-20 02:00:00,21,16874,97.8,Dr.Khan
+1366,64,Female,Cardiology,Heart Attack,2023-04-11 22:00:00,4,152001,69.8,Dr.Mehta
+1367,53,Male,General,Migraine,2023-05-05 04:00:00,13,45344,63.3,Dr.Verma
+1368,84,Female,General,Fever,2023-04-13 05:00:00,17,17191,81.8,Dr.Sharma
+1369,69,Female,Neurology,Asthma,2023-02-24 12:00:00,3,119153,72.9,Dr.Mehta
+1370,19,Male,Cardiology,Diabetes,2023-02-25 00:00:00,11,90814,72.7,Dr.Mehta
+1371,43,Female,Pediatrics,Fracture,2023-03-10 08:00:00,8,135932,60.7,Dr.Sharma
+1372,37,Male,Pediatrics,Diabetes,2023-06-17 04:00:00,2,28036,83.1,Dr.Mehta
+1373,57,Female,Pediatrics,Heart Attack,2023-07-13 11:00:00,21,23956,70.4,Dr.Sharma
+1374,35,Female,General,Fever,2023-01-06 19:00:00,12,95952,67.6,Dr.Verma
+1375,82,Male,Orthopedics,Heart Attack,2023-11-05 22:00:00,20,142547,61.9,Dr.Verma
+1376,38,Female,Orthopedics,Migraine,2023-09-04 05:00:00,16,72052,74.3,Dr.Mehta
+1377,52,Female,Pediatrics,Asthma,2023-01-26 13:00:00,23,130032,93.8,Dr.Sharma
+1378,26,Female,Pediatrics,Heart Attack,2023-11-04 11:00:00,25,146119,73.2,Dr.Mehta
+1379,78,Female,Orthopedics,Fever,2023-01-12 09:00:00,16,140713,86.2,Dr.Verma
+1380,79,Female,Orthopedics,Diabetes,2023-07-24 15:00:00,10,87282,89.2,Dr.Sharma
+1381,71,Female,Neurology,Diabetes,2023-06-19 23:00:00,12,115367,72.9,Dr.Singh
+1382,41,Female,Neurology,Fracture,2023-07-03 09:00:00,21,89798,91.6,Dr.Singh
+1383,21,Female,Cardiology,Diabetes,2023-12-16 01:00:00,12,111774,86.7,Dr.Mehta
+1384,65,Female,Cardiology,Fever,2023-12-05 21:00:00,14,95928,81.7,Dr.Verma
+1385,46,Female,General,Heart Attack,2023-04-12 22:00:00,6,89713,60.4,Dr.Verma
+1386,84,Female,Cardiology,Fracture,2023-07-31 07:00:00,25,76647,61.7,Dr.Sharma
+1387,64,Female,Orthopedics,Fracture,2023-12-17 12:00:00,17,108612,98.1,Dr.Verma
+1388,54,Male,Cardiology,Fever,2023-09-24 20:00:00,9,123162,90.1,Dr.Mehta
+1389,84,Male,Neurology,Heart Attack,2023-11-21 12:00:00,16,148028,96.0,Dr.Khan
+1390,71,Female,Neurology,Asthma,2023-06-08 11:00:00,11,102757,94.7,Dr.Mehta
+1391,48,Female,Neurology,Diabetes,2023-04-14 22:00:00,5,26877,61.2,Dr.Sharma
+1392,19,Female,Pediatrics,Fracture,2023-07-06 19:00:00,22,98946,90.5,Dr.Mehta
+1393,24,Male,General,Fracture,2023-10-26 12:00:00,23,58733,77.6,Dr.Khan
+1394,47,Female,Orthopedics,Fracture,2023-12-06 03:00:00,22,15968,90.4,Dr.Khan
+1395,55,Female,General,Fracture,2023-09-08 10:00:00,10,22723,60.7,Dr.Singh
+1396,20,Female,Neurology,Fracture,2023-09-15 16:00:00,8,99512,71.4,Dr.Sharma
+1397,26,Female,General,Asthma,2023-07-06 06:00:00,3,151831,89.0,Dr.Singh
+1398,65,Male,Cardiology,Fracture,2023-04-27 12:00:00,19,86824,90.5,Dr.Khan
+1399,68,Female,Neurology,Diabetes,2023-06-04 15:00:00,9,77899,84.0,Dr.Mehta
+1400,19,Male,Pediatrics,Fever,2023-07-01 02:00:00,23,25121,71.9,Dr.Khan
+1401,52,Female,Pediatrics,Heart Attack,2023-10-25 13:00:00,22,111950,72.2,Dr.Sharma
+1402,23,Female,Orthopedics,Heart Attack,2023-07-22 17:00:00,5,20209,97.1,Dr.Sharma
+1403,66,Male,Pediatrics,Asthma,2023-10-17 05:00:00,24,136485,77.1,Dr.Mehta
+1404,73,Male,Cardiology,Fracture,2023-01-10 13:00:00,5,132828,77.4,Dr.Khan
+1405,76,Male,Cardiology,Heart Attack,2023-10-04 17:00:00,13,158668,81.4,Dr.Sharma
+1406,58,Female,Pediatrics,Fever,2023-07-05 01:00:00,13,54073,76.0,Dr.Khan
+1407,60,Male,Neurology,Asthma,2023-12-31 15:00:00,24,35943,81.4,Dr.Khan
+1408,80,Male,Pediatrics,Fever,2023-06-22 06:00:00,17,56331,76.8,Dr.Verma
+1409,59,Female,Neurology,Asthma,2023-06-24 09:00:00,23,130327,91.8,Dr.Khan
+1410,47,Female,Cardiology,Asthma,2023-02-16 15:00:00,16,44385,95.0,Dr.Khan
+1411,68,Female,Cardiology,Asthma,2023-10-22 00:00:00,21,143338,95.8,Dr.Mehta
+1412,57,Male,Cardiology,Asthma,2023-09-14 00:00:00,22,34819,81.9,Dr.Khan
+1413,74,Male,Cardiology,Asthma,2023-11-11 10:00:00,22,19233,77.2,Dr.Singh
+1414,53,Male,General,Fever,2023-02-03 22:00:00,11,44464,87.2,Dr.Mehta
+1415,76,Female,Pediatrics,Heart Attack,2023-03-19 00:00:00,11,123605,92.3,Dr.Mehta
+1416,21,Male,Orthopedics,Asthma,2023-11-17 18:00:00,25,101137,81.8,Dr.Mehta
+1417,20,Male,Neurology,Asthma,2023-01-16 01:00:00,20,64499,87.0,Dr.Verma
+1418,24,Male,Cardiology,Asthma,2023-07-05 11:00:00,24,109093,88.9,Dr.Sharma
+1419,55,Female,General,Heart Attack,2023-05-28 10:00:00,15,107992,86.1,Dr.Sharma
+1420,65,Male,General,Fever,2023-12-09 11:00:00,24,94098,88.8,Dr.Sharma
+1421,32,Male,Pediatrics,Asthma,2023-11-09 01:00:00,19,88079,68.3,Dr.Singh
+1422,28,Male,Neurology,Asthma,2023-11-24 18:00:00,19,27021,79.4,Dr.Mehta
+1423,75,Female,General,Asthma,2023-04-16 06:00:00,6,50441,82.8,Dr.Sharma
+1424,68,Male,General,Heart Attack,2023-08-03 18:00:00,15,90099,60.5,Dr.Khan
+1425,61,Female,General,Heart Attack,2023-09-13 15:00:00,19,32012,92.9,Dr.Verma
+1426,50,Female,Cardiology,Asthma,2023-12-20 13:00:00,20,82424,83.6,Dr.Mehta
+1427,46,Male,Neurology,Asthma,2023-01-03 07:00:00,24,29308,65.3,Dr.Khan
+1428,19,Female,Pediatrics,Fracture,2023-12-23 15:00:00,9,128510,91.4,Dr.Khan
+1429,30,Female,Pediatrics,Fever,2023-05-10 23:00:00,9,27291,87.7,Dr.Khan
+1430,78,Female,Pediatrics,Heart Attack,2023-02-16 22:00:00,25,25695,89.2,Dr.Verma
+1431,40,Female,Pediatrics,Fracture,2023-08-13 21:00:00,25,106392,75.3,Dr.Singh
+1432,65,Female,Pediatrics,Fracture,2023-10-13 05:00:00,6,44638,92.9,Dr.Verma
+1433,65,Female,General,Asthma,2023-02-17 14:00:00,11,64008,76.1,Dr.Khan
+1434,38,Male,Pediatrics,Diabetes,2023-01-15 09:00:00,24,58510,82.1,Dr.Singh
+1435,31,Female,Pediatrics,Asthma,2023-11-24 23:00:00,6,44061,60.4,Dr.Mehta
+1436,64,Male,Cardiology,Migraine,2023-12-07 22:00:00,20,124743,84.9,Dr.Verma
+1437,24,Female,Pediatrics,Fracture,2023-02-27 20:00:00,4,114398,87.7,Dr.Sharma
+1438,51,Female,Neurology,Fracture,2023-11-26 03:00:00,6,47338,82.0,Dr.Khan
+1439,77,Female,Cardiology,Heart Attack,2023-11-29 07:00:00,20,113653,79.3,Dr.Khan
+1440,65,Male,Pediatrics,Fever,2023-12-31 17:00:00,16,117593,91.2,Dr.Khan
+1441,69,Male,Orthopedics,Fever,2023-03-20 17:00:00,15,91796,86.3,Dr.Khan
+1442,23,Female,General,Migraine,2023-07-31 08:00:00,22,97601,71.0,Dr.Sharma
+1443,31,Male,Cardiology,Asthma,2023-12-29 03:00:00,9,150373,96.9,Dr.Khan
+1444,36,Male,Orthopedics,Heart Attack,2023-11-26 03:00:00,14,79174,87.3,Dr.Khan
+1445,37,Male,General,Asthma,2023-08-09 16:00:00,16,69041,98.0,Dr.Singh
+1446,31,Male,Cardiology,Heart Attack,2023-03-13 10:00:00,19,91772,97.3,Dr.Sharma
+1447,83,Male,Pediatrics,Fracture,2023-01-31 11:00:00,9,135707,95.3,Dr.Khan
+1448,29,Female,General,Fever,2023-04-05 19:00:00,17,117018,89.1,Dr.Verma
+1449,65,Male,Orthopedics,Diabetes,2023-01-24 00:00:00,12,23120,83.6,Dr.Sharma
+1450,57,Female,General,Asthma,2023-03-13 18:00:00,15,79973,67.0,Dr.Mehta
+1451,58,Female,Pediatrics,Migraine,2023-01-28 06:00:00,22,121495,81.1,Dr.Verma
+1452,32,Female,Orthopedics,Diabetes,2023-10-06 22:00:00,11,45139,89.5,Dr.Verma
+1453,38,Male,General,Migraine,2023-08-04 22:00:00,18,158290,80.2,Dr.Verma
+1454,58,Male,Orthopedics,Asthma,2023-07-09 12:00:00,24,131600,93.4,Dr.Khan
+1455,38,Female,Cardiology,Migraine,2023-10-23 07:00:00,20,137296,64.6,Dr.Sharma
+1456,64,Female,Neurology,Migraine,2023-05-30 05:00:00,25,24095,74.9,Dr.Verma
+1457,20,Female,Cardiology,Diabetes,2023-05-28 04:00:00,16,97790,79.6,Dr.Sharma
+1458,22,Female,Pediatrics,Migraine,2023-03-17 23:00:00,8,90112,76.8,Dr.Sharma
+1459,66,Male,General,Asthma,2023-06-12 04:00:00,25,104761,64.5,Dr.Singh
+1460,59,Male,Orthopedics,Heart Attack,2023-03-05 10:00:00,17,137838,66.2,Dr.Sharma
+1461,20,Male,Cardiology,Fracture,2023-08-04 11:00:00,7,64286,92.2,Dr.Khan
+1462,78,Male,Pediatrics,Migraine,2023-12-31 16:00:00,9,91028,78.8,Dr.Singh
+1463,18,Male,Neurology,Heart Attack,2023-07-14 20:00:00,8,112563,62.3,Dr.Sharma
+1464,82,Female,Cardiology,Heart Attack,2023-04-20 13:00:00,22,123471,61.0,Dr.Singh
+1465,66,Female,Cardiology,Asthma,2023-09-09 18:00:00,4,126018,78.4,Dr.Mehta
+1466,84,Female,Cardiology,Fever,2023-10-27 13:00:00,19,61866,66.7,Dr.Khan
+1467,81,Female,Cardiology,Asthma,2023-06-22 10:00:00,15,159737,87.2,Dr.Singh
+1468,38,Male,Orthopedics,Asthma,2023-04-02 03:00:00,3,13424,90.6,Dr.Sharma
+1469,68,Female,Pediatrics,Diabetes,2023-09-18 05:00:00,16,84884,69.1,Dr.Sharma
+1470,32,Male,Neurology,Asthma,2023-03-10 10:00:00,20,102097,82.9,Dr.Sharma
+1471,49,Female,Neurology,Fracture,2023-12-31 01:00:00,19,21073,66.3,Dr.Sharma
+1472,34,Male,Cardiology,Fever,2023-04-27 07:00:00,14,78771,71.9,Dr.Sharma
+1473,50,Female,General,Asthma,2023-05-08 11:00:00,10,100186,94.2,Dr.Singh
+1474,76,Male,Cardiology,Fever,2023-09-23 11:00:00,5,101926,81.1,Dr.Sharma
+1475,47,Female,Cardiology,Diabetes,2023-01-05 19:00:00,2,29615,94.1,Dr.Singh
+1476,24,Male,Neurology,Heart Attack,2023-03-16 23:00:00,10,53071,69.0,Dr.Mehta
+1477,39,Male,Orthopedics,Fracture,2023-02-15 17:00:00,17,48225,73.0,Dr.Sharma
+1478,70,Female,Orthopedics,Asthma,2023-05-23 01:00:00,2,106708,78.3,Dr.Khan
+1479,52,Male,Pediatrics,Fracture,2023-07-22 09:00:00,25,60659,78.7,Dr.Sharma
+1480,55,Female,Cardiology,Heart Attack,2023-03-07 17:00:00,16,96574,98.3,Dr.Sharma
+1481,46,Female,Pediatrics,Fever,2023-05-06 14:00:00,9,120192,64.8,Dr.Khan
+1482,37,Male,Cardiology,Asthma,2023-10-09 10:00:00,25,129996,92.8,Dr.Mehta
+1483,58,Male,Cardiology,Diabetes,2023-12-10 10:00:00,6,39203,93.2,Dr.Verma
+1484,60,Male,Cardiology,Heart Attack,2023-01-06 09:00:00,24,145722,81.4,Dr.Mehta
+1485,78,Female,Neurology,Migraine,2023-08-18 13:00:00,8,36531,73.5,Dr.Sharma
+1486,59,Female,Pediatrics,Migraine,2023-01-10 04:00:00,11,15237,80.1,Dr.Khan
+1487,84,Male,Cardiology,Diabetes,2023-07-09 12:00:00,12,18654,71.5,Dr.Singh
+1488,73,Female,Orthopedics,Heart Attack,2023-11-18 04:00:00,25,41753,90.8,Dr.Sharma
+1489,23,Female,Pediatrics,Fracture,2023-10-19 16:00:00,8,141239,79.3,Dr.Verma
+1490,44,Male,Neurology,Fever,2023-03-26 20:00:00,25,42766,95.6,Dr.Sharma
+1491,43,Female,Cardiology,Heart Attack,2023-04-05 12:00:00,10,114638,84.1,Dr.Sharma
+1492,18,Male,Pediatrics,Migraine,2023-10-13 09:00:00,8,73937,80.0,Dr.Singh
+1493,30,Male,Orthopedics,Migraine,2023-10-27 22:00:00,17,17912,87.4,Dr.Sharma
+1494,69,Male,Cardiology,Migraine,2023-04-13 15:00:00,18,77732,79.6,Dr.Singh
+1495,41,Female,Neurology,Migraine,2023-01-02 10:00:00,10,16187,94.8,Dr.Singh
+1496,27,Female,Pediatrics,Fracture,2023-06-12 00:00:00,5,82473,67.4,Dr.Sharma
+1497,37,Female,Neurology,Fracture,2023-08-15 00:00:00,11,94683,97.4,Dr.Sharma
+1498,36,Male,Cardiology,Heart Attack,2023-06-11 05:00:00,14,89161,91.3,Dr.Mehta
+1499,29,Female,Pediatrics,Migraine,2023-12-08 05:00:00,2,53815,93.1,Dr.Mehta
+1500,24,Female,Orthopedics,Diabetes,2023-10-24 17:00:00,3,125452,78.8,Dr.Singh
+1501,69,Female,Cardiology,Diabetes,2023-10-15 12:00:00,24,100315,92.2,Dr.Mehta
+1502,73,Male,Pediatrics,Migraine,2023-01-08 23:00:00,2,49708,72.1,Dr.Mehta
+1503,51,Female,Cardiology,Heart Attack,2023-11-08 12:00:00,11,76321,89.4,Dr.Mehta
+1504,59,Male,Orthopedics,Diabetes,2023-10-03 21:00:00,20,28058,65.7,Dr.Mehta
+1505,79,Male,Orthopedics,Asthma,2023-05-25 13:00:00,9,148650,72.1,Dr.Singh
+1506,74,Female,Cardiology,Migraine,2023-08-04 08:00:00,13,123451,77.3,Dr.Singh
+1507,20,Male,General,Diabetes,2023-10-28 17:00:00,4,54595,72.7,Dr.Sharma
+1508,81,Female,Neurology,Fever,2023-11-27 10:00:00,21,111887,75.1,Dr.Mehta
+1509,22,Female,Neurology,Migraine,2023-07-21 06:00:00,17,112513,91.6,Dr.Khan
+1510,19,Female,General,Asthma,2023-01-16 11:00:00,22,102232,70.2,Dr.Singh
+1511,45,Female,Pediatrics,Migraine,2023-08-14 15:00:00,22,20000,88.7,Dr.Sharma
+1512,67,Male,Orthopedics,Asthma,2023-09-06 09:00:00,10,142021,63.2,Dr.Verma
+1513,23,Male,Orthopedics,Asthma,2023-01-22 16:00:00,2,153467,89.5,Dr.Verma
+1514,37,Female,Pediatrics,Heart Attack,2023-10-26 23:00:00,10,156173,90.5,Dr.Singh
+1515,35,Male,Neurology,Diabetes,2023-03-15 09:00:00,5,157152,75.7,Dr.Mehta
+1516,44,Male,General,Fracture,2023-11-22 07:00:00,14,149465,87.9,Dr.Singh
+1517,84,Male,Cardiology,Fever,2023-07-21 09:00:00,5,121383,95.2,Dr.Verma
+1518,40,Male,Pediatrics,Fever,2023-04-28 20:00:00,24,20417,90.8,Dr.Singh
+1519,32,Male,General,Fever,2023-01-22 04:00:00,16,80851,75.2,Dr.Sharma
+1520,26,Male,Cardiology,Migraine,2023-01-07 23:00:00,8,48281,78.8,Dr.Sharma
+1521,31,Female,General,Diabetes,2023-09-28 09:00:00,24,44559,90.0,Dr.Mehta
+1522,26,Female,Pediatrics,Heart Attack,2023-05-18 20:00:00,20,134931,71.5,Dr.Mehta
+1523,56,Female,Orthopedics,Diabetes,2023-11-03 18:00:00,12,132252,91.0,Dr.Singh
+1524,46,Female,Orthopedics,Migraine,2023-03-26 18:00:00,5,89266,72.9,Dr.Singh
+1525,51,Male,Pediatrics,Heart Attack,2023-12-02 21:00:00,10,120980,91.0,Dr.Sharma
+1526,73,Male,General,Diabetes,2023-12-10 04:00:00,16,31146,63.7,Dr.Mehta
+1527,56,Male,Cardiology,Fever,2023-02-07 14:00:00,20,44849,62.1,Dr.Sharma
+1528,28,Female,Cardiology,Fever,2023-08-25 02:00:00,8,139350,98.3,Dr.Khan
+1529,43,Female,Cardiology,Diabetes,2023-12-09 07:00:00,19,78779,93.5,Dr.Mehta
+1530,38,Male,Cardiology,Diabetes,2023-04-28 00:00:00,8,92901,94.0,Dr.Khan
+1531,73,Male,Cardiology,Heart Attack,2023-01-25 16:00:00,7,80494,96.6,Dr.Mehta
+1532,38,Male,Pediatrics,Fracture,2023-11-16 14:00:00,12,41919,77.1,Dr.Mehta
+1533,27,Male,Neurology,Migraine,2023-06-23 17:00:00,5,134308,71.3,Dr.Sharma
+1534,67,Male,General,Diabetes,2023-01-10 04:00:00,11,124228,65.4,Dr.Sharma
+1535,46,Male,Neurology,Fracture,2023-11-03 07:00:00,10,113209,79.5,Dr.Singh
+1536,24,Female,Pediatrics,Fever,2023-09-05 16:00:00,8,64272,68.8,Dr.Mehta
+1537,64,Female,General,Migraine,2023-01-26 19:00:00,20,107188,96.0,Dr.Verma
+1538,32,Male,Neurology,Heart Attack,2023-04-05 21:00:00,9,153081,60.6,Dr.Khan
+1539,76,Male,Orthopedics,Asthma,2023-01-07 01:00:00,18,108174,65.9,Dr.Khan
+1540,73,Female,Orthopedics,Migraine,2023-12-15 09:00:00,19,85152,69.8,Dr.Khan
+1541,42,Male,Cardiology,Fracture,2023-01-10 00:00:00,17,52029,68.0,Dr.Singh
+1542,55,Male,Neurology,Diabetes,2023-10-18 19:00:00,8,89375,69.0,Dr.Khan
+1543,56,Female,General,Migraine,2023-07-06 02:00:00,21,67013,85.3,Dr.Singh
+1544,61,Male,Cardiology,Heart Attack,2023-08-01 19:00:00,7,102467,72.9,Dr.Verma
+1545,22,Female,Cardiology,Heart Attack,2023-10-24 03:00:00,8,18758,83.8,Dr.Verma
+1546,39,Male,General,Diabetes,2023-11-23 00:00:00,22,40144,94.2,Dr.Mehta
+1547,29,Female,Neurology,Diabetes,2023-02-16 21:00:00,10,128467,83.3,Dr.Mehta
+1548,64,Male,Orthopedics,Migraine,2023-01-07 10:00:00,18,68346,86.8,Dr.Khan
+1549,22,Male,Orthopedics,Asthma,2023-02-15 10:00:00,3,76083,74.3,Dr.Mehta
+1550,52,Male,Neurology,Asthma,2023-09-07 15:00:00,16,92496,66.5,Dr.Sharma
+1551,66,Male,Cardiology,Migraine,2023-07-27 06:00:00,22,76859,72.6,Dr.Mehta
+1552,81,Female,General,Diabetes,2023-01-31 16:00:00,19,124278,97.1,Dr.Sharma
+1553,37,Female,Orthopedics,Migraine,2023-03-27 10:00:00,15,48312,84.0,Dr.Singh
+1554,18,Male,General,Diabetes,2023-07-16 06:00:00,22,124248,71.0,Dr.Verma
+1555,66,Male,Pediatrics,Diabetes,2023-09-24 09:00:00,9,42995,77.5,Dr.Singh
+1556,18,Male,General,Fracture,2023-05-06 00:00:00,11,66848,92.2,Dr.Verma
+1557,22,Male,Cardiology,Heart Attack,2023-12-13 07:00:00,3,98997,85.8,Dr.Khan
+1558,84,Female,Neurology,Diabetes,2023-12-29 14:00:00,18,143124,81.7,Dr.Sharma
+1559,75,Male,Orthopedics,Heart Attack,2023-10-07 03:00:00,19,46417,94.0,Dr.Khan
+1560,65,Female,Orthopedics,Migraine,2023-06-15 02:00:00,20,98933,86.0,Dr.Khan
+1561,73,Female,Pediatrics,Migraine,2023-11-17 15:00:00,19,21502,84.8,Dr.Mehta
+1562,23,Female,General,Diabetes,2023-09-23 10:00:00,5,23163,67.6,Dr.Sharma
+1563,23,Female,Cardiology,Fever,2023-07-09 03:00:00,17,125591,64.5,Dr.Verma
+1564,38,Female,General,Fever,2023-06-11 17:00:00,20,118405,97.1,Dr.Khan
+1565,19,Female,Neurology,Diabetes,2023-10-31 18:00:00,6,67717,83.2,Dr.Sharma
+1566,77,Male,Cardiology,Fracture,2023-07-23 00:00:00,13,104200,76.2,Dr.Sharma
+1567,21,Female,Orthopedics,Heart Attack,2023-03-08 04:00:00,23,68274,82.8,Dr.Khan
+1568,54,Female,General,Heart Attack,2023-12-31 08:00:00,11,53032,62.8,Dr.Khan
+1569,75,Female,General,Asthma,2023-01-25 17:00:00,20,75835,91.7,Dr.Khan
+1570,67,Female,Pediatrics,Diabetes,2023-09-11 01:00:00,14,58155,68.6,Dr.Verma
+1571,33,Female,Pediatrics,Fever,2023-08-28 19:00:00,17,132626,91.0,Dr.Verma
+1572,49,Male,Cardiology,Fever,2023-08-02 07:00:00,17,72927,80.7,Dr.Khan
+1573,54,Female,Neurology,Diabetes,2023-01-19 03:00:00,17,59483,70.9,Dr.Mehta
+1574,69,Female,Neurology,Diabetes,2023-06-29 20:00:00,20,91350,61.6,Dr.Singh
+1575,46,Female,Pediatrics,Asthma,2023-11-22 02:00:00,23,124189,91.4,Dr.Verma
+1576,37,Female,Cardiology,Migraine,2023-03-29 03:00:00,9,52502,67.1,Dr.Sharma
+1577,71,Male,General,Fever,2023-09-10 22:00:00,24,151052,62.4,Dr.Khan
+1578,77,Male,Cardiology,Fracture,2023-11-10 12:00:00,17,80603,89.1,Dr.Khan
+1579,50,Male,Neurology,Fracture,2023-12-14 11:00:00,16,109808,73.7,Dr.Singh
+1580,19,Female,Orthopedics,Fever,2023-07-08 16:00:00,9,153671,75.2,Dr.Sharma
+1581,51,Female,General,Diabetes,2023-04-25 15:00:00,12,75888,69.8,Dr.Singh
+1582,77,Female,Pediatrics,Diabetes,2023-09-13 14:00:00,17,41573,93.1,Dr.Singh
+1583,84,Male,Orthopedics,Migraine,2023-06-27 00:00:00,10,122672,71.7,Dr.Singh
+1584,44,Female,Neurology,Heart Attack,2023-08-17 13:00:00,8,12979,68.4,Dr.Khan
+1585,28,Male,Neurology,Diabetes,2023-09-28 06:00:00,21,79768,72.2,Dr.Mehta
+1586,56,Male,Pediatrics,Asthma,2023-09-17 19:00:00,11,157038,68.1,Dr.Singh
+1587,73,Male,Neurology,Heart Attack,2023-03-30 12:00:00,17,73335,72.5,Dr.Sharma
+1588,81,Female,Pediatrics,Diabetes,2023-10-03 02:00:00,2,113245,63.6,Dr.Singh
+1589,21,Male,Neurology,Migraine,2023-07-17 21:00:00,3,89741,66.4,Dr.Verma
+1590,37,Female,Cardiology,Diabetes,2023-12-06 06:00:00,22,43772,76.3,Dr.Mehta
+1591,50,Male,Neurology,Diabetes,2023-08-29 06:00:00,5,59022,93.8,Dr.Sharma
+1592,24,Female,Cardiology,Migraine,2023-11-22 22:00:00,21,89482,62.6,Dr.Sharma
+1593,77,Male,Cardiology,Fracture,2023-12-24 18:00:00,23,27429,68.5,Dr.Sharma
+1594,25,Male,General,Migraine,2023-12-29 20:00:00,13,73403,94.9,Dr.Khan
+1595,62,Female,Orthopedics,Fracture,2023-09-29 15:00:00,23,73398,94.2,Dr.Sharma
+1596,79,Male,Neurology,Heart Attack,2023-08-07 21:00:00,12,135566,86.2,Dr.Singh
+1597,63,Female,Neurology,Migraine,2023-02-13 02:00:00,24,30330,69.5,Dr.Mehta
+1598,69,Male,Pediatrics,Fever,2023-05-21 14:00:00,7,136718,76.4,Dr.Mehta
+1599,35,Male,Pediatrics,Fracture,2023-06-23 07:00:00,12,72745,68.4,Dr.Khan
+1600,73,Male,Neurology,Fracture,2023-10-12 09:00:00,11,108399,65.3,Dr.Singh
+1601,46,Male,Orthopedics,Migraine,2023-08-03 05:00:00,20,94426,74.9,Dr.Sharma
+1602,22,Male,Orthopedics,Diabetes,2023-06-10 04:00:00,3,56367,82.3,Dr.Verma
+1603,42,Female,Pediatrics,Diabetes,2023-02-23 10:00:00,21,149745,74.1,Dr.Verma
+1604,41,Female,Pediatrics,Heart Attack,2023-09-19 22:00:00,2,45220,83.6,Dr.Mehta
+1605,52,Male,General,Fracture,2023-06-07 15:00:00,9,17360,71.7,Dr.Verma
+1606,35,Female,Orthopedics,Asthma,2023-01-14 08:00:00,16,123018,73.6,Dr.Sharma
+1607,48,Male,Neurology,Heart Attack,2023-04-14 10:00:00,5,103975,90.5,Dr.Sharma
+1608,46,Male,General,Diabetes,2023-11-18 12:00:00,13,143799,93.8,Dr.Singh
+1609,39,Male,Cardiology,Diabetes,2023-02-13 05:00:00,25,79744,72.6,Dr.Mehta
+1610,64,Male,Cardiology,Diabetes,2023-05-29 12:00:00,21,14492,82.1,Dr.Singh
+1611,38,Male,Cardiology,Asthma,2023-07-06 16:00:00,2,14998,71.0,Dr.Verma
+1612,69,Male,Cardiology,Heart Attack,2023-01-31 05:00:00,16,76122,62.4,Dr.Singh
+1613,34,Male,Cardiology,Fracture,2023-03-02 14:00:00,16,48933,88.5,Dr.Verma
+1614,75,Male,General,Heart Attack,2023-12-10 17:00:00,3,148482,66.9,Dr.Verma
+1615,42,Male,General,Diabetes,2023-08-04 12:00:00,17,29535,76.6,Dr.Verma
+1616,20,Female,General,Asthma,2023-03-18 07:00:00,14,142360,78.9,Dr.Verma
+1617,28,Female,Orthopedics,Heart Attack,2023-03-03 13:00:00,18,44085,67.4,Dr.Singh
+1618,72,Male,Orthopedics,Fever,2023-06-05 19:00:00,9,29671,64.0,Dr.Singh
+1619,76,Male,Cardiology,Diabetes,2023-09-22 05:00:00,8,52636,73.6,Dr.Sharma
+1620,32,Male,Neurology,Asthma,2023-09-24 13:00:00,19,33332,96.6,Dr.Singh
+1621,58,Male,Cardiology,Asthma,2023-03-13 16:00:00,19,71393,83.8,Dr.Verma
+1622,56,Male,General,Heart Attack,2023-09-22 07:00:00,5,60907,74.9,Dr.Verma
+1623,26,Female,Neurology,Asthma,2023-11-24 09:00:00,7,90297,61.9,Dr.Sharma
+1624,48,Male,General,Asthma,2023-03-24 21:00:00,16,91485,83.2,Dr.Khan
+1625,64,Female,Pediatrics,Heart Attack,2023-01-10 08:00:00,21,12146,63.9,Dr.Mehta
+1626,82,Female,Orthopedics,Migraine,2023-12-16 14:00:00,6,30481,81.0,Dr.Mehta
+1627,74,Male,Orthopedics,Diabetes,2023-07-10 03:00:00,7,35956,89.0,Dr.Mehta
+1628,24,Male,Pediatrics,Fever,2023-10-11 22:00:00,21,40819,76.5,Dr.Mehta
+1629,33,Female,Neurology,Asthma,2023-04-27 14:00:00,18,25847,71.8,Dr.Mehta
+1630,47,Male,Neurology,Migraine,2023-04-20 18:00:00,23,58565,62.2,Dr.Singh
+1631,28,Male,Neurology,Fracture,2023-03-24 14:00:00,20,93351,61.4,Dr.Sharma
+1632,56,Male,General,Migraine,2023-03-21 08:00:00,24,57716,76.8,Dr.Sharma
+1633,18,Female,Cardiology,Fracture,2023-06-22 08:00:00,6,60703,94.0,Dr.Khan
+1634,25,Female,Pediatrics,Asthma,2023-02-08 16:00:00,8,81494,69.7,Dr.Mehta
+1635,21,Male,Cardiology,Asthma,2023-11-04 20:00:00,7,93162,82.2,Dr.Singh
+1636,37,Female,Orthopedics,Heart Attack,2023-07-06 03:00:00,3,60983,86.4,Dr.Mehta
+1637,69,Male,Orthopedics,Heart Attack,2023-12-01 20:00:00,20,44829,62.7,Dr.Verma
+1638,29,Female,Pediatrics,Diabetes,2023-07-03 19:00:00,17,72588,66.2,Dr.Mehta
+1639,84,Female,Pediatrics,Asthma,2023-04-21 02:00:00,4,15585,73.0,Dr.Mehta
+1640,36,Female,Orthopedics,Diabetes,2023-07-07 02:00:00,6,84900,85.9,Dr.Singh
+1641,21,Male,Cardiology,Fever,2023-02-26 16:00:00,6,151322,77.1,Dr.Verma
+1642,40,Male,Orthopedics,Migraine,2023-10-28 20:00:00,11,70894,88.3,Dr.Sharma
+1643,68,Female,Cardiology,Fracture,2023-09-20 09:00:00,12,28029,93.4,Dr.Khan
+1644,25,Male,Cardiology,Migraine,2023-02-23 15:00:00,8,116647,89.2,Dr.Khan
+1645,22,Female,General,Migraine,2023-08-01 23:00:00,24,30775,98.1,Dr.Verma
+1646,74,Male,General,Heart Attack,2023-07-16 07:00:00,7,40658,89.1,Dr.Verma
+1647,57,Male,Pediatrics,Fever,2023-03-15 05:00:00,15,33688,92.8,Dr.Khan
+1648,40,Female,Pediatrics,Heart Attack,2023-02-14 23:00:00,12,142782,92.0,Dr.Khan
+1649,68,Male,Pediatrics,Migraine,2023-10-05 06:00:00,11,157228,88.2,Dr.Singh
+1650,74,Female,Neurology,Heart Attack,2023-04-07 11:00:00,21,96306,90.9,Dr.Mehta
+1651,42,Male,Orthopedics,Fever,2023-07-09 10:00:00,25,103413,95.9,Dr.Singh
+1652,55,Female,Neurology,Asthma,2023-04-01 12:00:00,2,107527,78.5,Dr.Singh
+1653,18,Female,General,Migraine,2023-08-27 06:00:00,13,102322,84.7,Dr.Khan
+1654,38,Female,Orthopedics,Heart Attack,2023-01-18 16:00:00,4,92527,80.0,Dr.Singh
+1655,57,Male,Pediatrics,Diabetes,2023-05-12 16:00:00,12,158031,92.8,Dr.Verma
+1656,31,Male,Pediatrics,Asthma,2023-07-19 04:00:00,16,120503,76.8,Dr.Sharma
+1657,84,Male,General,Heart Attack,2023-06-10 11:00:00,11,25088,91.6,Dr.Sharma
+1658,83,Female,Neurology,Heart Attack,2023-08-12 01:00:00,9,70007,90.8,Dr.Mehta
+1659,35,Female,Neurology,Fever,2023-03-07 05:00:00,9,156226,97.0,Dr.Verma
+1660,44,Female,General,Migraine,2023-06-11 23:00:00,9,71741,69.9,Dr.Verma
+1661,30,Female,Neurology,Heart Attack,2023-10-04 12:00:00,9,42193,87.4,Dr.Khan
+1662,51,Male,Neurology,Diabetes,2023-05-02 14:00:00,10,140536,89.2,Dr.Singh
+1663,26,Male,Orthopedics,Migraine,2023-02-27 21:00:00,18,104214,96.0,Dr.Singh
+1664,44,Female,General,Migraine,2023-11-06 17:00:00,4,95260,94.9,Dr.Khan
+1665,55,Female,General,Fracture,2023-10-12 19:00:00,2,74172,82.2,Dr.Verma
+1666,58,Female,Neurology,Fever,2023-09-06 17:00:00,14,30407,82.4,Dr.Mehta
+1667,57,Female,Cardiology,Migraine,2023-10-19 11:00:00,18,68824,66.8,Dr.Khan
+1668,32,Male,General,Asthma,2023-10-12 15:00:00,8,76746,97.5,Dr.Singh
+1669,71,Male,Cardiology,Migraine,2023-09-30 06:00:00,6,149824,70.1,Dr.Verma
+1670,64,Male,Cardiology,Diabetes,2023-07-05 21:00:00,16,57476,88.0,Dr.Sharma
+1671,68,Male,Cardiology,Diabetes,2023-01-08 04:00:00,11,34085,90.7,Dr.Verma
+1672,49,Male,Pediatrics,Asthma,2023-08-06 21:00:00,19,75274,77.2,Dr.Sharma
+1673,77,Female,Orthopedics,Heart Attack,2023-04-10 21:00:00,5,159566,68.4,Dr.Sharma
+1674,44,Male,Orthopedics,Fracture,2023-10-10 03:00:00,4,83366,67.6,Dr.Khan
+1675,71,Male,General,Asthma,2023-06-20 17:00:00,15,68110,93.0,Dr.Singh
+1676,31,Male,Orthopedics,Fracture,2023-11-27 23:00:00,11,110698,79.8,Dr.Mehta
+1677,34,Male,Cardiology,Fever,2023-08-06 13:00:00,19,108018,63.8,Dr.Khan
+1678,53,Male,Orthopedics,Migraine,2023-07-20 08:00:00,14,56294,87.7,Dr.Singh
+1679,55,Male,Neurology,Heart Attack,2023-12-02 21:00:00,10,155250,69.9,Dr.Sharma
+1680,67,Female,Orthopedics,Asthma,2023-06-23 12:00:00,5,99755,93.7,Dr.Verma
+1681,37,Female,Cardiology,Migraine,2023-05-18 02:00:00,5,20524,72.2,Dr.Sharma
+1682,76,Female,Cardiology,Heart Attack,2023-05-16 05:00:00,20,72320,68.0,Dr.Singh
+1683,40,Male,Neurology,Diabetes,2023-11-16 16:00:00,7,148583,63.6,Dr.Mehta
+1684,53,Female,Orthopedics,Migraine,2023-10-04 10:00:00,14,70216,79.9,Dr.Sharma
+1685,80,Female,Pediatrics,Fracture,2023-03-01 05:00:00,21,96036,77.5,Dr.Verma
+1686,54,Male,Pediatrics,Migraine,2023-06-29 19:00:00,23,102668,89.0,Dr.Sharma
+1687,63,Female,Pediatrics,Heart Attack,2023-05-16 02:00:00,8,116250,78.1,Dr.Khan
+1688,78,Female,Cardiology,Asthma,2023-08-25 05:00:00,4,141102,73.5,Dr.Singh
+1689,83,Male,Pediatrics,Fever,2023-01-20 11:00:00,20,34079,70.4,Dr.Verma
+1690,51,Male,General,Migraine,2023-09-18 00:00:00,18,88478,71.0,Dr.Singh
+1691,45,Female,Pediatrics,Fever,2023-09-29 09:00:00,9,90941,95.7,Dr.Singh
+1692,31,Female,Cardiology,Migraine,2023-03-24 21:00:00,16,34554,66.7,Dr.Singh
+1693,54,Female,Neurology,Fever,2023-02-24 22:00:00,6,111680,98.0,Dr.Mehta
+1694,79,Male,Pediatrics,Heart Attack,2023-08-18 20:00:00,18,29486,72.8,Dr.Sharma
+1695,50,Male,General,Heart Attack,2023-04-04 07:00:00,19,79524,63.8,Dr.Mehta
+1696,41,Female,Neurology,Migraine,2023-12-10 01:00:00,9,60876,69.9,Dr.Singh
+1697,25,Female,Pediatrics,Heart Attack,2023-10-10 19:00:00,13,34937,62.6,Dr.Singh
+1698,44,Female,General,Fracture,2023-12-15 08:00:00,10,133703,90.4,Dr.Sharma
+1699,33,Male,Neurology,Diabetes,2023-07-15 17:00:00,2,48129,79.9,Dr.Sharma
+1700,83,Male,General,Migraine,2023-12-09 02:00:00,5,49775,73.2,Dr.Khan
+1701,53,Male,Neurology,Migraine,2023-01-06 16:00:00,25,138450,85.6,Dr.Sharma
+1702,27,Female,General,Fracture,2023-04-16 14:00:00,12,141850,84.4,Dr.Sharma
+1703,22,Male,Cardiology,Migraine,2023-01-01 22:00:00,5,17101,96.1,Dr.Khan
+1704,74,Male,Cardiology,Migraine,2023-09-05 02:00:00,3,53125,96.9,Dr.Mehta
+1705,80,Female,Neurology,Heart Attack,2023-07-06 09:00:00,10,116911,86.3,Dr.Mehta
+1706,69,Male,General,Asthma,2023-04-15 23:00:00,25,127164,91.5,Dr.Singh
+1707,26,Male,General,Diabetes,2023-04-22 09:00:00,11,159909,90.5,Dr.Singh
+1708,24,Female,Orthopedics,Asthma,2023-08-23 15:00:00,25,94089,79.1,Dr.Sharma
+1709,31,Male,Cardiology,Fever,2023-03-07 03:00:00,13,13107,87.2,Dr.Verma
+1710,68,Male,General,Fever,2023-07-07 17:00:00,20,141297,63.4,Dr.Verma
+1711,69,Male,Orthopedics,Diabetes,2023-08-12 06:00:00,20,35834,89.2,Dr.Sharma
+1712,74,Female,Pediatrics,Fever,2023-03-29 13:00:00,2,29877,97.0,Dr.Khan
+1713,24,Male,Neurology,Fracture,2023-03-25 21:00:00,2,111773,63.6,Dr.Mehta
+1714,28,Female,Orthopedics,Migraine,2023-05-10 15:00:00,24,101364,92.2,Dr.Mehta
+1715,78,Female,Orthopedics,Migraine,2023-08-05 11:00:00,24,20878,95.9,Dr.Singh
+1716,80,Female,Pediatrics,Heart Attack,2023-04-03 04:00:00,5,37053,69.0,Dr.Singh
+1717,66,Male,General,Heart Attack,2023-05-19 08:00:00,17,99288,80.4,Dr.Verma
+1718,25,Female,Neurology,Asthma,2023-07-18 20:00:00,24,49791,95.7,Dr.Singh
+1719,22,Male,Orthopedics,Diabetes,2023-03-10 05:00:00,24,113232,96.9,Dr.Khan
+1720,21,Male,Orthopedics,Diabetes,2023-07-27 15:00:00,9,72940,65.3,Dr.Sharma
+1721,64,Female,Pediatrics,Fracture,2023-02-20 11:00:00,21,99045,73.7,Dr.Khan
+1722,74,Male,General,Heart Attack,2023-02-22 07:00:00,17,82293,86.9,Dr.Sharma
+1723,60,Male,Neurology,Migraine,2023-03-28 17:00:00,24,66047,68.8,Dr.Khan
+1724,35,Male,Pediatrics,Fracture,2023-04-15 08:00:00,5,62676,72.8,Dr.Mehta
+1725,68,Male,Orthopedics,Fever,2023-01-11 06:00:00,16,115197,61.3,Dr.Verma
+1726,21,Female,Cardiology,Migraine,2023-12-17 12:00:00,2,88129,66.2,Dr.Verma
+1727,73,Male,General,Asthma,2023-04-23 18:00:00,10,99955,81.8,Dr.Khan
+1728,77,Female,Pediatrics,Fracture,2023-10-21 20:00:00,2,97441,85.2,Dr.Sharma
+1729,66,Male,Neurology,Asthma,2023-11-26 15:00:00,12,42730,85.1,Dr.Mehta
+1730,76,Female,Pediatrics,Fever,2023-10-20 15:00:00,21,147157,90.0,Dr.Khan
+1731,57,Female,Orthopedics,Fever,2023-10-31 18:00:00,17,95344,76.2,Dr.Mehta
+1732,49,Female,Pediatrics,Fracture,2023-02-06 06:00:00,9,118273,70.8,Dr.Singh
+1733,39,Male,General,Fracture,2023-05-16 06:00:00,12,142522,61.0,Dr.Mehta
+1734,79,Male,Neurology,Fracture,2023-09-30 11:00:00,10,148856,68.3,Dr.Verma
+1735,64,Female,General,Fracture,2023-07-30 15:00:00,19,110691,72.3,Dr.Mehta
+1736,30,Female,Orthopedics,Fever,2023-01-03 15:00:00,8,128493,67.2,Dr.Mehta
+1737,82,Female,Cardiology,Migraine,2023-07-27 03:00:00,4,81825,61.2,Dr.Singh
+1738,21,Male,Cardiology,Migraine,2023-10-21 18:00:00,14,121193,66.4,Dr.Verma
+1739,57,Male,Orthopedics,Fever,2023-10-30 08:00:00,21,59594,85.7,Dr.Mehta
+1740,30,Female,Cardiology,Asthma,2023-05-21 21:00:00,13,117343,84.3,Dr.Singh
+1741,62,Male,Neurology,Asthma,2023-03-28 17:00:00,6,24711,96.0,Dr.Mehta
+1742,45,Male,Neurology,Diabetes,2023-04-23 23:00:00,3,147313,90.7,Dr.Sharma
+1743,47,Female,Pediatrics,Asthma,2023-04-19 15:00:00,24,48204,82.0,Dr.Sharma
+1744,62,Male,Neurology,Fever,2023-05-07 12:00:00,20,109171,65.6,Dr.Khan
+1745,68,Female,Pediatrics,Heart Attack,2023-04-21 04:00:00,5,13655,81.8,Dr.Khan
+1746,43,Male,Orthopedics,Asthma,2023-06-16 09:00:00,3,35045,62.8,Dr.Mehta
+1747,84,Male,General,Fracture,2023-01-15 20:00:00,5,158020,76.8,Dr.Sharma
+1748,51,Male,Pediatrics,Heart Attack,2023-04-11 09:00:00,11,135337,75.2,Dr.Sharma
+1749,28,Male,Orthopedics,Migraine,2023-04-25 01:00:00,21,44927,76.7,Dr.Singh
+1750,18,Male,Cardiology,Diabetes,2023-02-25 05:00:00,5,31365,71.0,Dr.Sharma
+1751,31,Male,Pediatrics,Fracture,2023-11-17 14:00:00,21,132601,86.5,Dr.Verma
+1752,64,Male,Neurology,Diabetes,2023-09-04 15:00:00,2,158544,92.4,Dr.Mehta
+1753,54,Male,Orthopedics,Migraine,2023-11-29 23:00:00,19,36959,89.6,Dr.Khan
+1754,40,Female,Orthopedics,Migraine,2023-07-24 22:00:00,8,110263,84.3,Dr.Khan
+1755,50,Female,Orthopedics,Heart Attack,2023-02-10 12:00:00,25,53972,80.9,Dr.Verma
+1756,74,Female,Cardiology,Migraine,2023-11-27 13:00:00,13,122169,61.6,Dr.Singh
+1757,56,Female,Orthopedics,Fracture,2023-06-17 19:00:00,8,73905,87.9,Dr.Mehta
+1758,21,Female,Orthopedics,Asthma,2023-09-07 01:00:00,7,30552,81.1,Dr.Verma
+1759,21,Male,Neurology,Diabetes,2023-05-20 14:00:00,21,60012,70.7,Dr.Verma
+1760,50,Female,General,Migraine,2023-06-30 11:00:00,11,91716,72.9,Dr.Singh
+1761,45,Male,General,Fever,2023-06-28 18:00:00,10,130155,96.0,Dr.Sharma
+1762,74,Female,Pediatrics,Migraine,2023-04-14 19:00:00,19,15111,84.1,Dr.Singh
+1763,57,Male,Orthopedics,Fracture,2023-07-22 15:00:00,14,153738,78.5,Dr.Mehta
+1764,68,Male,Cardiology,Fever,2023-09-25 15:00:00,17,108141,84.0,Dr.Sharma
+1765,57,Male,Orthopedics,Migraine,2023-01-08 16:00:00,12,141543,76.1,Dr.Sharma
+1766,41,Male,Pediatrics,Heart Attack,2023-02-17 13:00:00,3,149647,78.3,Dr.Khan
+1767,62,Male,General,Fever,2023-11-04 05:00:00,2,34729,71.4,Dr.Mehta
+1768,59,Male,Orthopedics,Heart Attack,2023-07-27 06:00:00,2,25872,77.1,Dr.Mehta
+1769,66,Female,Neurology,Diabetes,2023-12-22 17:00:00,15,126949,86.5,Dr.Singh
+1770,30,Male,Orthopedics,Fever,2023-08-09 14:00:00,14,39806,61.9,Dr.Singh
+1771,60,Male,Pediatrics,Diabetes,2023-08-27 05:00:00,19,33896,90.6,Dr.Singh
+1772,37,Male,General,Migraine,2023-11-25 21:00:00,23,81340,71.2,Dr.Khan
+1773,70,Female,Pediatrics,Migraine,2023-08-30 23:00:00,6,147180,86.3,Dr.Verma
+1774,71,Male,Orthopedics,Fever,2023-05-01 15:00:00,24,129749,84.8,Dr.Singh
+1775,59,Female,Pediatrics,Fracture,2023-07-12 05:00:00,24,88646,85.2,Dr.Singh
+1776,81,Male,Pediatrics,Diabetes,2023-03-27 22:00:00,16,41074,83.5,Dr.Mehta
+1777,54,Female,General,Migraine,2023-05-03 05:00:00,14,61784,96.9,Dr.Sharma
+1778,19,Male,Cardiology,Fracture,2023-09-06 10:00:00,6,113897,79.7,Dr.Khan
+1779,58,Female,Pediatrics,Migraine,2023-02-24 20:00:00,6,35239,88.2,Dr.Singh
+1780,70,Female,General,Diabetes,2023-09-03 12:00:00,2,89611,87.2,Dr.Verma
+1781,24,Male,Pediatrics,Diabetes,2023-08-02 05:00:00,17,13747,69.4,Dr.Verma
+1782,25,Female,Cardiology,Fever,2023-04-23 01:00:00,12,60112,71.2,Dr.Singh
+1783,36,Male,General,Fracture,2023-01-17 08:00:00,6,48696,76.5,Dr.Sharma
+1784,74,Male,Pediatrics,Migraine,2023-09-15 16:00:00,5,112800,71.0,Dr.Mehta
+1785,53,Female,Pediatrics,Asthma,2023-10-28 17:00:00,3,147274,74.3,Dr.Mehta
+1786,83,Female,Orthopedics,Diabetes,2023-09-24 05:00:00,17,33679,75.3,Dr.Khan
+1787,76,Female,General,Heart Attack,2023-06-03 03:00:00,18,129994,83.4,Dr.Verma
+1788,55,Male,Orthopedics,Fracture,2023-08-27 16:00:00,17,109076,68.8,Dr.Verma
+1789,63,Female,Neurology,Heart Attack,2023-06-01 03:00:00,4,155529,91.0,Dr.Verma
+1790,40,Female,General,Fracture,2023-05-11 01:00:00,2,146903,77.0,Dr.Khan
+1791,24,Male,General,Fracture,2023-04-30 11:00:00,4,26912,87.2,Dr.Singh
+1792,44,Male,Orthopedics,Migraine,2023-03-18 13:00:00,20,121997,63.5,Dr.Verma
+1793,57,Female,Neurology,Fever,2023-12-20 05:00:00,19,99642,78.3,Dr.Mehta
+1794,30,Female,General,Migraine,2023-09-01 05:00:00,9,28736,61.5,Dr.Khan
+1795,32,Male,General,Asthma,2023-03-05 05:00:00,3,50058,86.1,Dr.Sharma
+1796,19,Male,Neurology,Asthma,2023-11-12 08:00:00,9,149187,73.5,Dr.Mehta
+1797,67,Male,Orthopedics,Migraine,2023-02-25 00:00:00,21,92355,96.5,Dr.Mehta
+1798,78,Male,Neurology,Fracture,2023-08-05 00:00:00,5,62092,72.7,Dr.Verma
+1799,73,Female,Pediatrics,Heart Attack,2023-03-02 08:00:00,21,59427,81.8,Dr.Sharma
+1800,43,Female,Pediatrics,Migraine,2023-05-12 00:00:00,13,136004,70.2,Dr.Verma
+1801,57,Female,General,Diabetes,2023-08-29 07:00:00,5,53952,84.0,Dr.Mehta
+1802,82,Female,General,Diabetes,2023-12-31 13:00:00,24,35515,78.2,Dr.Mehta
+1803,57,Female,General,Fracture,2023-12-29 00:00:00,14,96929,74.5,Dr.Sharma
+1804,37,Male,Orthopedics,Diabetes,2023-11-23 14:00:00,18,158891,68.2,Dr.Sharma
+1805,40,Male,Pediatrics,Migraine,2023-03-27 14:00:00,4,39131,64.6,Dr.Sharma
+1806,66,Female,Neurology,Asthma,2023-02-04 13:00:00,10,49787,65.0,Dr.Mehta
+1807,47,Male,Neurology,Heart Attack,2023-11-27 15:00:00,17,81431,98.4,Dr.Mehta
+1808,74,Male,Cardiology,Asthma,2023-12-03 19:00:00,17,41572,76.1,Dr.Mehta
+1809,75,Male,Orthopedics,Migraine,2023-04-12 01:00:00,3,108320,60.5,Dr.Verma
+1810,20,Male,Orthopedics,Heart Attack,2023-01-07 04:00:00,16,49536,96.6,Dr.Sharma
+1811,66,Female,General,Heart Attack,2023-08-25 07:00:00,24,30970,61.2,Dr.Singh
+1812,42,Male,Pediatrics,Fracture,2023-01-28 16:00:00,20,50667,76.3,Dr.Singh
+1813,52,Female,Orthopedics,Fever,2023-01-15 20:00:00,6,149727,87.7,Dr.Khan
+1814,35,Female,Orthopedics,Fracture,2023-12-09 22:00:00,23,150364,95.2,Dr.Verma
+1815,42,Female,Cardiology,Fracture,2023-06-30 13:00:00,18,86847,87.5,Dr.Khan
+1816,40,Female,General,Heart Attack,2023-02-10 09:00:00,3,71267,78.0,Dr.Sharma
+1817,21,Female,General,Migraine,2023-08-27 09:00:00,5,133290,97.4,Dr.Mehta
+1818,70,Female,Cardiology,Diabetes,2023-05-15 01:00:00,24,40751,61.9,Dr.Sharma
+1819,27,Female,Cardiology,Heart Attack,2023-07-15 11:00:00,7,108778,97.9,Dr.Sharma
+1820,43,Male,Orthopedics,Fever,2023-11-25 12:00:00,4,112647,92.7,Dr.Mehta
+1821,30,Female,Orthopedics,Migraine,2023-03-28 04:00:00,12,117080,95.7,Dr.Mehta
+1822,28,Female,Cardiology,Fracture,2023-08-24 18:00:00,14,44255,70.1,Dr.Khan
+1823,43,Female,Orthopedics,Diabetes,2023-10-30 19:00:00,15,117987,65.8,Dr.Verma
+1824,79,Female,General,Heart Attack,2023-06-04 07:00:00,17,102574,85.6,Dr.Verma
+1825,81,Male,Pediatrics,Diabetes,2023-12-21 21:00:00,25,141514,80.0,Dr.Sharma
+1826,43,Male,Neurology,Asthma,2023-06-13 02:00:00,20,37809,80.3,Dr.Khan
+1827,51,Male,Neurology,Fever,2023-06-17 21:00:00,2,102813,95.5,Dr.Singh
+1828,84,Male,Neurology,Heart Attack,2023-11-19 18:00:00,4,134786,84.0,Dr.Verma
+1829,33,Male,Orthopedics,Asthma,2023-08-21 05:00:00,2,53176,72.2,Dr.Singh
+1830,81,Female,Orthopedics,Fracture,2023-11-14 15:00:00,11,122079,75.6,Dr.Mehta
+1831,25,Female,General,Migraine,2023-10-16 07:00:00,10,26727,65.5,Dr.Khan
+1832,33,Female,Pediatrics,Diabetes,2023-09-18 19:00:00,24,118278,67.7,Dr.Sharma
+1833,40,Male,Neurology,Fever,2023-03-30 03:00:00,10,101725,65.9,Dr.Mehta
+1834,20,Male,Orthopedics,Heart Attack,2023-05-26 05:00:00,2,40497,91.2,Dr.Sharma
+1835,72,Male,General,Heart Attack,2023-11-12 07:00:00,23,21820,87.2,Dr.Sharma
+1836,75,Male,Orthopedics,Heart Attack,2023-08-13 04:00:00,8,122332,80.6,Dr.Sharma
+1837,43,Female,Cardiology,Fracture,2023-04-13 07:00:00,23,47711,74.6,Dr.Mehta
+1838,74,Female,Pediatrics,Asthma,2023-04-30 14:00:00,20,85621,85.8,Dr.Singh
+1839,69,Male,Pediatrics,Fever,2023-10-11 15:00:00,23,20984,91.3,Dr.Verma
+1840,71,Female,Orthopedics,Migraine,2023-03-07 13:00:00,21,154597,93.9,Dr.Singh
+1841,71,Male,Neurology,Heart Attack,2023-02-10 04:00:00,5,93235,81.2,Dr.Mehta
+1842,56,Female,General,Fever,2023-10-07 04:00:00,17,149873,91.6,Dr.Singh
+1843,25,Female,Cardiology,Heart Attack,2023-04-16 22:00:00,11,35730,79.8,Dr.Khan
+1844,79,Male,Orthopedics,Asthma,2023-10-07 06:00:00,17,42457,78.4,Dr.Khan
+1845,58,Male,Pediatrics,Migraine,2023-07-14 02:00:00,19,102340,93.3,Dr.Singh
+1846,78,Male,Orthopedics,Migraine,2023-12-31 10:00:00,14,101465,75.1,Dr.Sharma
+1847,82,Male,Orthopedics,Fracture,2023-07-11 00:00:00,9,129048,75.5,Dr.Verma
+1848,30,Female,Pediatrics,Fever,2023-11-13 08:00:00,23,149352,72.0,Dr.Singh
+1849,44,Female,Neurology,Asthma,2023-11-07 20:00:00,17,133638,80.1,Dr.Sharma
+1850,30,Male,Neurology,Fever,2023-03-19 06:00:00,23,32752,81.1,Dr.Sharma
+1851,21,Female,Pediatrics,Heart Attack,2023-12-30 16:00:00,7,57812,85.5,Dr.Khan
+1852,82,Female,Orthopedics,Diabetes,2023-09-30 11:00:00,22,147245,76.8,Dr.Singh
+1853,79,Female,Pediatrics,Asthma,2023-02-09 08:00:00,9,93245,68.7,Dr.Khan
+1854,80,Female,Orthopedics,Asthma,2023-01-03 15:00:00,13,140318,93.4,Dr.Khan
+1855,77,Female,General,Migraine,2023-04-10 14:00:00,22,95325,73.6,Dr.Singh
+1856,61,Male,Pediatrics,Heart Attack,2023-01-06 07:00:00,10,19361,95.5,Dr.Verma
+1857,52,Male,Cardiology,Diabetes,2023-05-11 05:00:00,8,81987,68.3,Dr.Mehta
+1858,84,Female,Pediatrics,Fracture,2023-12-30 22:00:00,23,134049,81.7,Dr.Sharma
+1859,55,Female,Cardiology,Diabetes,2023-06-24 04:00:00,25,108956,80.8,Dr.Singh
+1860,61,Male,General,Diabetes,2023-01-09 23:00:00,9,31651,91.9,Dr.Khan
+1861,32,Female,Pediatrics,Heart Attack,2023-06-30 11:00:00,9,43092,65.7,Dr.Khan
+1862,68,Male,General,Migraine,2023-03-21 23:00:00,7,138447,95.0,Dr.Verma
+1863,72,Female,Cardiology,Fracture,2023-11-09 08:00:00,2,156927,80.6,Dr.Khan
+1864,63,Male,Neurology,Fracture,2023-02-03 13:00:00,15,123427,82.7,Dr.Mehta
+1865,51,Female,General,Migraine,2023-10-09 14:00:00,8,26515,79.8,Dr.Khan
+1866,31,Female,Neurology,Migraine,2023-06-12 08:00:00,22,103640,61.8,Dr.Singh
+1867,20,Female,Neurology,Fracture,2023-01-07 05:00:00,6,134724,79.3,Dr.Singh
+1868,60,Male,Orthopedics,Asthma,2023-09-03 12:00:00,17,106748,70.4,Dr.Verma
+1869,63,Male,Orthopedics,Diabetes,2023-06-16 15:00:00,14,99926,73.4,Dr.Verma
+1870,69,Male,Cardiology,Migraine,2023-10-09 06:00:00,16,81168,85.1,Dr.Singh
+1871,81,Male,Orthopedics,Migraine,2023-08-14 18:00:00,4,48238,79.3,Dr.Singh
+1872,51,Male,General,Asthma,2023-10-15 15:00:00,13,53553,64.0,Dr.Singh
+1873,73,Female,General,Fever,2023-06-18 03:00:00,17,122359,63.2,Dr.Verma
+1874,65,Male,Neurology,Diabetes,2023-01-03 22:00:00,10,22332,67.5,Dr.Singh
+1875,36,Male,Orthopedics,Heart Attack,2023-02-17 01:00:00,22,24503,67.7,Dr.Verma
+1876,74,Female,Pediatrics,Asthma,2023-06-17 15:00:00,14,70706,83.5,Dr.Verma
+1877,21,Male,Pediatrics,Migraine,2023-05-26 10:00:00,10,126613,67.2,Dr.Singh
+1878,58,Female,Neurology,Migraine,2023-10-17 15:00:00,2,109241,93.9,Dr.Sharma
+1879,81,Male,Pediatrics,Fracture,2023-05-31 18:00:00,6,99317,68.4,Dr.Sharma
+1880,62,Male,Orthopedics,Fever,2023-11-10 16:00:00,13,91051,63.9,Dr.Khan
+1881,80,Male,Cardiology,Heart Attack,2023-03-10 15:00:00,11,28391,93.7,Dr.Khan
+1882,21,Female,General,Heart Attack,2023-05-21 20:00:00,22,61105,71.6,Dr.Mehta
+1883,53,Female,Cardiology,Fever,2023-10-04 16:00:00,20,23766,76.6,Dr.Sharma
+1884,70,Female,Cardiology,Asthma,2023-02-15 19:00:00,5,124207,96.9,Dr.Verma
+1885,61,Male,Neurology,Fever,2023-04-28 09:00:00,16,123123,96.3,Dr.Khan
+1886,76,Male,General,Fever,2023-10-02 04:00:00,12,50198,87.6,Dr.Mehta
+1887,48,Male,Cardiology,Migraine,2023-08-03 05:00:00,4,55354,63.0,Dr.Sharma
+1888,63,Male,General,Migraine,2023-10-11 14:00:00,17,58983,83.0,Dr.Khan
+1889,46,Female,Orthopedics,Asthma,2023-07-08 12:00:00,14,143616,98.0,Dr.Sharma
+1890,76,Male,Cardiology,Diabetes,2023-11-10 01:00:00,4,84301,96.4,Dr.Khan
+1891,26,Male,Pediatrics,Fracture,2023-11-17 04:00:00,13,124786,64.4,Dr.Verma
+1892,35,Female,General,Heart Attack,2023-12-22 23:00:00,19,78426,75.5,Dr.Verma
+1893,24,Female,General,Migraine,2023-02-14 17:00:00,9,115332,72.4,Dr.Sharma
+1894,65,Female,Orthopedics,Heart Attack,2023-08-04 18:00:00,10,90192,65.3,Dr.Singh
+1895,33,Female,Orthopedics,Diabetes,2023-02-11 04:00:00,4,53233,86.8,Dr.Verma
+1896,39,Female,Orthopedics,Heart Attack,2023-03-25 01:00:00,6,141692,70.8,Dr.Sharma
+1897,74,Female,Orthopedics,Diabetes,2023-04-20 06:00:00,25,116923,73.5,Dr.Verma
+1898,42,Female,Neurology,Asthma,2023-08-24 20:00:00,16,125862,63.8,Dr.Khan
+1899,27,Male,Pediatrics,Heart Attack,2023-06-07 12:00:00,6,152325,79.3,Dr.Verma
+1900,19,Male,Pediatrics,Migraine,2023-11-12 18:00:00,13,48818,66.4,Dr.Singh
+1901,33,Male,Neurology,Heart Attack,2023-04-19 11:00:00,6,25550,76.8,Dr.Khan
+1902,79,Male,Cardiology,Diabetes,2023-08-14 11:00:00,12,98176,65.9,Dr.Singh
+1903,54,Female,General,Migraine,2023-10-06 14:00:00,5,60272,96.7,Dr.Sharma
+1904,84,Male,Neurology,Asthma,2023-12-24 23:00:00,16,76495,65.9,Dr.Sharma
+1905,32,Male,Pediatrics,Heart Attack,2023-03-31 10:00:00,15,46731,80.2,Dr.Khan
+1906,41,Male,Orthopedics,Diabetes,2023-09-25 14:00:00,17,70973,67.9,Dr.Singh
+1907,28,Male,Cardiology,Heart Attack,2023-01-31 22:00:00,12,70201,63.3,Dr.Khan
+1908,44,Female,Cardiology,Heart Attack,2023-07-18 08:00:00,8,63882,68.1,Dr.Singh
+1909,55,Male,Pediatrics,Asthma,2023-06-01 20:00:00,7,121865,62.5,Dr.Khan
+1910,72,Male,Cardiology,Diabetes,2023-12-16 12:00:00,7,99712,65.7,Dr.Sharma
+1911,42,Male,Neurology,Asthma,2023-10-10 21:00:00,12,82187,79.2,Dr.Verma
+1912,69,Female,Pediatrics,Asthma,2023-12-05 11:00:00,12,28681,85.2,Dr.Sharma
+1913,59,Female,General,Asthma,2023-11-07 15:00:00,18,96468,63.7,Dr.Khan
+1914,37,Female,Orthopedics,Heart Attack,2023-05-30 07:00:00,3,37903,77.2,Dr.Verma
+1915,79,Female,Pediatrics,Diabetes,2023-09-25 15:00:00,8,58494,82.5,Dr.Khan
+1916,47,Male,Cardiology,Fever,2023-01-12 07:00:00,22,73406,69.3,Dr.Verma
+1917,28,Female,Neurology,Diabetes,2023-07-23 14:00:00,23,32910,74.6,Dr.Khan
+1918,82,Male,Cardiology,Diabetes,2023-01-18 18:00:00,24,69644,63.1,Dr.Sharma
+1919,79,Male,Pediatrics,Migraine,2023-09-22 10:00:00,9,51506,68.8,Dr.Verma
+1920,21,Female,Cardiology,Asthma,2023-12-19 10:00:00,5,137764,78.1,Dr.Sharma
+1921,78,Male,General,Heart Attack,2023-09-06 07:00:00,6,139232,98.0,Dr.Verma
+1922,81,Female,Pediatrics,Diabetes,2023-11-03 17:00:00,5,12676,98.3,Dr.Singh
+1923,73,Male,Pediatrics,Heart Attack,2023-03-27 14:00:00,24,101157,97.6,Dr.Khan
+1924,35,Male,Cardiology,Migraine,2023-12-29 12:00:00,23,106801,76.5,Dr.Mehta
+1925,60,Male,General,Fever,2023-07-21 00:00:00,21,67942,63.5,Dr.Verma
+1926,54,Male,Pediatrics,Asthma,2023-09-04 02:00:00,19,81430,72.7,Dr.Singh
+1927,59,Female,Cardiology,Fracture,2023-10-09 00:00:00,10,128906,69.4,Dr.Mehta
+1928,59,Male,Neurology,Migraine,2023-08-22 20:00:00,13,67938,60.9,Dr.Verma
+1929,60,Male,Pediatrics,Asthma,2023-04-26 20:00:00,22,21539,64.0,Dr.Singh
+1930,52,Male,Orthopedics,Fracture,2023-08-12 01:00:00,21,67131,77.6,Dr.Mehta
+1931,64,Male,Orthopedics,Asthma,2023-08-27 01:00:00,14,49575,73.3,Dr.Verma
+1932,53,Male,General,Asthma,2023-11-09 18:00:00,22,68642,67.3,Dr.Mehta
+1933,19,Female,General,Diabetes,2023-06-25 12:00:00,10,46055,87.6,Dr.Verma
+1934,20,Male,Cardiology,Fever,2023-07-03 07:00:00,11,34181,74.0,Dr.Khan
+1935,82,Female,Neurology,Migraine,2023-07-03 14:00:00,22,157833,92.8,Dr.Khan
+1936,78,Female,General,Migraine,2023-02-11 05:00:00,11,31072,69.6,Dr.Mehta
+1937,57,Female,Cardiology,Asthma,2023-02-02 04:00:00,20,116502,80.9,Dr.Khan
+1938,29,Male,Neurology,Diabetes,2023-01-08 08:00:00,12,118201,67.4,Dr.Singh
+1939,70,Male,Cardiology,Diabetes,2023-09-01 21:00:00,9,103432,79.2,Dr.Khan
+1940,27,Female,Orthopedics,Heart Attack,2023-06-02 18:00:00,7,146895,66.2,Dr.Verma
+1941,43,Female,Cardiology,Fracture,2023-11-12 04:00:00,16,12737,66.6,Dr.Mehta
+1942,40,Male,Neurology,Fracture,2023-09-14 13:00:00,13,56641,83.7,Dr.Sharma
+1943,18,Female,Pediatrics,Heart Attack,2023-02-21 21:00:00,10,39277,70.4,Dr.Mehta
+1944,72,Male,General,Heart Attack,2023-02-06 22:00:00,19,97385,67.0,Dr.Khan
+1945,52,Female,Neurology,Migraine,2023-05-14 18:00:00,2,106060,95.7,Dr.Singh
+1946,39,Female,Cardiology,Diabetes,2023-12-03 03:00:00,4,144889,62.0,Dr.Singh
+1947,51,Male,Orthopedics,Migraine,2023-01-18 05:00:00,25,68198,81.9,Dr.Singh
+1948,18,Male,Pediatrics,Heart Attack,2023-03-10 05:00:00,17,46913,81.2,Dr.Sharma
+1949,47,Female,Cardiology,Migraine,2023-01-11 03:00:00,15,148793,69.9,Dr.Verma
+1950,52,Male,General,Fever,2023-05-31 04:00:00,2,111602,77.6,Dr.Sharma
+1951,40,Female,Neurology,Fracture,2023-12-28 07:00:00,16,125179,63.7,Dr.Sharma
+1952,73,Male,Orthopedics,Migraine,2023-09-07 13:00:00,12,77856,87.8,Dr.Khan
+1953,34,Female,Pediatrics,Heart Attack,2023-06-30 09:00:00,16,78212,68.8,Dr.Khan
+1954,27,Male,General,Fracture,2023-02-22 10:00:00,2,69578,67.8,Dr.Sharma
+1955,53,Male,General,Migraine,2023-05-10 05:00:00,15,122928,72.4,Dr.Singh
+1956,77,Female,Neurology,Asthma,2023-07-11 03:00:00,15,43171,94.7,Dr.Singh
+1957,43,Male,Cardiology,Fracture,2023-04-11 23:00:00,8,156359,90.7,Dr.Mehta
+1958,21,Male,Pediatrics,Diabetes,2023-09-15 14:00:00,3,38036,96.4,Dr.Khan
+1959,82,Male,Cardiology,Fracture,2023-12-24 05:00:00,25,80225,85.2,Dr.Mehta
+1960,47,Male,Orthopedics,Fracture,2023-03-17 19:00:00,19,58562,85.6,Dr.Singh
+1961,29,Male,General,Diabetes,2023-04-03 19:00:00,16,107093,78.7,Dr.Verma
+1962,59,Female,General,Fever,2023-02-16 23:00:00,20,112742,94.8,Dr.Mehta
+1963,39,Male,Orthopedics,Heart Attack,2023-09-22 03:00:00,18,147962,79.8,Dr.Mehta
+1964,80,Male,Cardiology,Fracture,2023-06-18 15:00:00,5,128804,73.9,Dr.Singh
+1965,37,Female,Cardiology,Fracture,2023-04-14 23:00:00,12,48803,84.7,Dr.Singh
+1966,54,Male,Neurology,Heart Attack,2023-03-22 19:00:00,23,42585,81.2,Dr.Sharma
+1967,54,Female,Pediatrics,Heart Attack,2023-01-26 05:00:00,8,143210,65.1,Dr.Singh
+1968,34,Female,Pediatrics,Fever,2023-06-23 21:00:00,25,84204,75.3,Dr.Verma
+1969,51,Female,Orthopedics,Fracture,2023-09-07 10:00:00,3,26436,72.3,Dr.Singh
+1970,25,Female,Orthopedics,Migraine,2023-03-27 11:00:00,9,134095,92.6,Dr.Verma
+1971,61,Male,Neurology,Fever,2023-01-01 13:00:00,10,107970,74.8,Dr.Khan
+1972,68,Female,General,Diabetes,2023-06-22 18:00:00,16,15784,91.6,Dr.Sharma
+1973,81,Male,Orthopedics,Migraine,2023-09-04 02:00:00,6,127860,77.2,Dr.Mehta
+1974,39,Female,Pediatrics,Fever,2023-05-06 12:00:00,7,101891,89.0,Dr.Mehta
+1975,37,Male,Pediatrics,Asthma,2023-04-02 19:00:00,17,102961,65.6,Dr.Verma
+1976,54,Male,General,Heart Attack,2023-02-26 13:00:00,8,140010,95.5,Dr.Mehta
+1977,64,Female,Pediatrics,Fever,2023-09-30 06:00:00,23,85339,78.7,Dr.Verma
+1978,84,Male,Cardiology,Heart Attack,2023-11-11 01:00:00,22,80267,70.3,Dr.Khan
+1979,19,Male,Cardiology,Fever,2023-10-08 13:00:00,9,103367,69.6,Dr.Verma
+1980,33,Male,Pediatrics,Heart Attack,2023-07-09 16:00:00,15,41271,70.5,Dr.Sharma
+1981,35,Male,General,Fever,2023-09-22 13:00:00,9,34446,74.3,Dr.Singh
+1982,35,Female,Orthopedics,Fracture,2023-05-25 23:00:00,10,136879,87.7,Dr.Mehta
+1983,49,Female,General,Fever,2023-01-09 14:00:00,18,43904,96.5,Dr.Khan
+1984,76,Male,Orthopedics,Heart Attack,2023-05-15 12:00:00,9,86642,85.8,Dr.Verma
+1985,20,Female,Cardiology,Heart Attack,2023-09-14 01:00:00,5,51945,81.2,Dr.Khan
+1986,72,Female,Neurology,Diabetes,2023-08-25 13:00:00,8,46107,77.5,Dr.Sharma
+1987,59,Male,Orthopedics,Fracture,2023-12-28 04:00:00,24,100471,91.9,Dr.Sharma
+1988,59,Female,Pediatrics,Diabetes,2023-12-31 17:00:00,8,130749,92.7,Dr.Khan
+1989,63,Female,Cardiology,Fracture,2023-03-30 03:00:00,10,77401,71.5,Dr.Singh
+1990,25,Female,Neurology,Diabetes,2023-01-04 21:00:00,17,32531,96.6,Dr.Mehta
+1991,68,Male,General,Diabetes,2023-04-11 07:00:00,4,48182,75.4,Dr.Verma
+1992,34,Male,General,Fever,2023-11-16 10:00:00,8,36356,90.8,Dr.Khan
+1993,52,Female,General,Diabetes,2023-10-24 03:00:00,6,142655,97.2,Dr.Singh
+1994,63,Male,Pediatrics,Migraine,2023-02-06 05:00:00,24,59290,87.2,Dr.Khan
+1995,58,Male,Cardiology,Heart Attack,2023-02-28 22:00:00,24,67340,66.6,Dr.Mehta
+1996,39,Female,General,Fracture,2023-07-25 06:00:00,20,22513,82.7,Dr.Khan
+1997,44,Male,General,Fracture,2023-08-30 12:00:00,7,78012,64.9,Dr.Khan
+1998,49,Female,Neurology,Fracture,2023-12-25 23:00:00,16,147260,90.4,Dr.Mehta
+1999,20,Female,Neurology,Fracture,2023-10-03 14:00:00,17,72635,71.1,Dr.Singh
+2000,66,Female,Cardiology,Fever,2023-03-19 00:00:00,22,108384,86.8,Dr.Sharma
